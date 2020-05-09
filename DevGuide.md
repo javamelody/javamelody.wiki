@@ -68,7 +68,7 @@ This is an internal reminder of the steps of the release process.
     * Login and [Add new version](https://web.liferay.com/web/evernat/developer-apps) from [releases](https://github.com/javamelody/liferay-javamelody/releases) to the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285)
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
   * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies) and in [SpringBootStarter](SpringBootStarter)
-  * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html))
+  * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html)), maintainer : [Sergio Michels](https://github.com/sergiomichels)
     * increment javamelody-core and plugin versions in build.gradle
     * edit user / password in .grails\settings.groovy
     * grails clean && grails compile && grails publish-plugin

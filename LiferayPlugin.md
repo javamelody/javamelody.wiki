@@ -16,9 +16,44 @@ The Liferay plugin is also published in the [Liferay marketplace](https://web.li
 
 Then, if you want to monitor the SQL requests executed by Liferay and the jdbc connections used (_since v1.59.1_):
   * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```$TOMCAT_HOME/webapps/ROOT/WEB-INF/classes``` with the following line :
-```
+```properties
 jdbc.default.jndi.name=jdbc/LiferayPool
 ```
+  * From Liferay 7.0, thanks to _Adrián Rodríguez_, also modify the default `module.framework.system.packages.extra` in `portal-ext.properties` to add the package `org.apache.naming.factory` at the end.
+
+Example with the portal properties of Liferay Portal 7.2 from https://docs.liferay.com/ce/portal/7.2-latest/propertiesdoc/portal.properties.html#Module%20Framework
+
+```properties
+   module.framework.system.packages.extra=\
+        com.ibm.crypto.provider,\
+        com.ibm.db2.jcc,\
+        com.microsoft.sqlserver.jdbc,\
+        com.mysql.cj.jdbc,\
+        com.mysql.jdbc,\
+        com.p6spy.engine.spy,\
+        com.sun.security.auth.module,\
+        com.sybase.jdbc4.jdbc,\
+        oracle.jdbc,\
+        org.postgresql,\
+        org.hsqldb.jdbc,\
+        org.mariadb.jdbc,\
+        sun.misc,\
+        sun.net.util,\
+        sun.security.provider,\
+        \
+        #
+        # WebSocket Support
+        #
+        \
+        com.ibm.websphere.wsoc,\
+        io.undertow.websockets.jsr,\
+        javax.websocket,\
+        javax.websocket.server,\
+        org.apache.tomcat.websocket.server,\
+        weblogic.websocket.tyrus,\
+        org.apache.naming.factory
+```
+
   * Add a resource link with a name starting with "jdbc/" in the ```$TOMCAT_HOME/conf/context.xml``` file:
 ```xml
 <Context>
@@ -79,7 +114,7 @@ This is explained in the chapter [Weekly, daily or monthly reports by mail](User
 
 For Liferay, add the following Resource and Parameter lines in the ```$TOMCAT_HOME/conf/context.xml``` file:
 
-```
+```xml
 	...
 	<Context ... > 
 		...

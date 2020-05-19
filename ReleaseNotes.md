@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- *
+ * fix [#916](../issues/916) Monitoring a jdbc DataSource in WebLogic Server 12.2.1.4.
 
 ### 1.83.0 ###
 

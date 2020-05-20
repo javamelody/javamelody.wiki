@@ -33,6 +33,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2020**| |
 |:-----------|:----------|
+| David Overoye | $10 USD |
 | Daniele Baggio | €10 EUR |
 | David G Tinker | $10 USD |
 | Nathan Weisz, Nice software! | $5 USD |

@@ -112,7 +112,7 @@ Known [issues](https://github.com/javamelody/sonar-javamelody/issues): The authe
 
 ### Grails Plugin ###
 
-If you want to monitor an application developed with [Grails 3](http://www.grails.org), you can install JavaMelody with just a dependency. See the [JavaMelody Grails plugin](http://grails.org/plugin/grails-melody).
+If you want to monitor an application developed with [Grails 3](http://www.grails.org), you can install JavaMelody with just a dependency. See the [JavaMelody Grails plugin](https://github.com/javamelody/grails-melody-plugin#grails-melody-plugin).
 
 ## JavaMelody Setup ##
 

@@ -33,6 +33,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2020**| |
 |:-----------|:----------|
+| [Stefan Haack](https://shaack.com/) | €25 EUR |
 | David Overoye | $10 USD |
 | Daniele Baggio | €10 EUR |
 | David G Tinker | $10 USD |

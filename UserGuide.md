@@ -743,8 +743,8 @@ alone is enough, without the other dependencies like iText-rtf). And this needs 
 from Sun in the libraries of the server for the mail session.
 
 For this, if the webapp is in tomcat, download the jar files
-http://repo1.maven.org/maven2/javax/mail/mail/1.4.1/mail-1.4.1.jar
-and http://repo1.maven.org/maven2/javax/activation/activation/1.1/activation-1.1.jar.
+https://repo1.maven.org/maven2/javax/mail/mail/1.4.1/mail-1.4.1.jar
+and https://repo1.maven.org/maven2/javax/activation/activation/1.1/activation-1.1.jar.
 Then if it is tomcat 5.x, move the 2 jar files in `<tomcat_home>/common/lib`
 and if it is tomcat 6.x, move the 2 jar files in `<tomcat_home>/lib`
 

@@ -846,7 +846,7 @@ The monitoring page does not contain data such as passwords, but before using it
 
 Otherwise, it is possible to restrict its access by a regular expression on ip address of client with the parameter `allowed-addr-pattern`
 (regular expression with a range of internal ip addresses or fixed ip addresses of administrators).
-For example, "`192\.168\..*|123\.123\.123\.123`" to allow the ip addresses in the "`192.168.*.*`" range plus any pc hiding behind the gateway `123.123.123.123`.
+For example, "`192\.168\..*|123\.123\.123\.123`" to allow the ip addresses in the "`192.168.*.*`" range plus any pc hiding behind the gateway `123.123.123.123`. Or `127\.0\.0\.1|0:0:0:0:0:0:0:1` to allow only localhost in IPv4 or IPv6.
 
 Note that if you use a http proxy server like Apache in front of the server, the ip address of the client will be the one of Apache. So you may not use `allowed-addr-pattern` in this case, or do not use Apache to access this page, or you may enable mod\_proxy\_ajp in order that the monitored server knows the ip address of the clients. Example of httpd conf with ajp:
 

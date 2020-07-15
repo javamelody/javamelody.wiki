@@ -386,7 +386,7 @@ Three parameters can be defined in web.xml, in context or in system properties l
 
   * "sampling-seconds" to enable the hotspots sampling and to define its period. A period of 10 seconds can be recommended to have the lowest overhead, but then a few hours may be needed to have significant results for a webapp under real use. If you don't mind having a bit more overhead or want a result faster in test, you can use a value of 1 or 0.1 in second for this parameter.
   * "sampling-excluded-packages" to change the list of the excluded packages ("java,sun,com.sun,javax,org.apache,org.hibernate,oracle,org.postgresql,org.eclipse" by default)
-  * or "sampling-included-packages" for a white list of included package
+  * or "sampling-included-packages" for a list of included packages
 
 ## MongoDB monitoring ##
 If you use MongoDB V3, you can monitor calls to MongoDB collections (_since v1.61_).

@@ -44,7 +44,7 @@ For features needing JavaMelody parameters, here is a summary.
 | struts-transform-pattern | Idem for struts actions | | [doc](UserGuide#6-optional-parameters) |
 | sampling-seconds | Enables the hotspots sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | sampling-excluded-packages | Packages to exclude from sampling | see doc | [doc](UserGuideAdvanced#enable-hotspots-detection) |
-| sampling-included-packages | White list of package to include in sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
+| sampling-included-packages | Packages to include in sampling | | [doc](UserGuideAdvanced#enable-hotspots-detection) |
 | update-check-disabled | Disables the updated javamelody version check | false | [doc](UserGuideAdvanced#update-check) |
 | custom-reports | Add links to custom reports in the floating menu | | [doc](UserGuideAdvanced#custom-reports) |
 | graphite-address | _Since 1.68_, publish metrics to [Graphite](https://graphiteapp.org/) | | [doc](UserGuideAdvanced#sending-metrics-to-graphite) |

@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * 
+ * fix [#936](../issues/936) heap histo report missing with OpenJDK from third party providers.
 
 ### 1.85.0 ###
 

@@ -7,7 +7,7 @@
  * fix display of sources of spring-boot classes ([58afda8](../commit/58afda8)).
  * fix [#919](../issues/919) heap histo report failed with an early access version of the jdk, such as 15-ea.
  * fix [#916](../issues/916) Monitoring a jdbc DataSource in WebLogic Server 12.2.1.4.
- * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix [JENKINS-61519](https://issues.jenkins-ci.org/browse/JENKINS-61519): Odd rendering of Monitoring of Jenkins master plugin in Manage Jenkins screen.
+ * In the [Jenkins Monitoring plugin](https://wiki.jenkins.io/display/JENKINS/Monitoring), fix [JENKINS-61519](https://issues.jenkins-ci.org/browse/JENKINS-61519): Odd rendering of Monitoring of Jenkins master in Manage Jenkins screen.
  * added monitoring of Mongodb from the new Spring's MongoDatabaseFactory like from MongoDbFactory ([43074aa](../commit/43074aa))
 
 ### 1.84.0 ###

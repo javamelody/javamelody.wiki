@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ * 
+
+### 1.86.0 ###
+
  * fix [#940](../issues/940) When using the [Spring boot starter](SpringBootStarter), hits on Quartz jobs are not displayed in the monitoring page.
  * fix [#936](../issues/936) heap histo report missing with OpenJDK from third party providers.
  * fix [#943](../issues/943) incorrect Italian translation (thanks to _massimosala_). To contribute in your own language, join the translation project at https://poeditor.com/join/project/QIaCp4bThS.

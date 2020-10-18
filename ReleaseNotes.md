@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- * 
+ * fix [JENKINS-63974](https://issues.jenkins-ci.org/browse/JENKINS-63974), NPE when shutting down Jenkins
 
 ### 1.86.0 ###
 

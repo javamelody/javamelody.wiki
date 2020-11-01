@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * fix [JENKINS-63974](https://issues.jenkins-ci.org/browse/JENKINS-63974), NPE when shutting down Jenkins
+ * fix [JENKINS-64074](https://issues.jenkins-ci.org/browse/JENKINS-64074), links in the Administer page categorized in "Status Information"
 
 ### 1.86.0 ###
 

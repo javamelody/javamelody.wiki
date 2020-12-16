@@ -5,6 +5,7 @@
  * fix html page truncated when using [Real User Monitoring](UserGuide#18-real-user-monitoring) with the javamelody parameter `rum-enabled` and when the content length of the reponse is set ([PR 964](../pull/964), thanks to _Craig Andrews_).
  * fix [JENKINS-63974](https://issues.jenkins-ci.org/browse/JENKINS-63974), NPE when shutting down Jenkins
  * fix [JENKINS-64074](https://issues.jenkins-ci.org/browse/JENKINS-64074), links in the Administer page categorized in "Status Information"
+ * add new javamelody parameter `datadog-api-host` for specifying Datadog base API host such as `api.datadoghq.eu` (`api.datadoghq.com` by default)
 
 ### 1.86.0 ###
 

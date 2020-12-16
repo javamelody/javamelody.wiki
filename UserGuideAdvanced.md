@@ -148,7 +148,7 @@ conf/Catalina/localhost of Tomcat as in the following example:
 ```
 
 The optional parameters `resolution-seconds`, `storage-directory`, `log`, `warning-threshold-millis`,
-`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `cloudwatch-namespace`, `datadog-api-key`, `statsd-address` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
+`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `cloudwatch-namespace`, `datadog-api-key`, `datadog-api-host`, `statsd-address` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
 
 They have the same effects on the collect server than those of a monitored application as written in the [UserGuide](UserGuide#6-optional-parameters). In particular the parameter `resolution-seconds` defines the period of calls to urls of applications from collect server and the resolution of charts in the monitoring. Logs such as connect exceptions are printed in the standard output of the server, and to have more logs you can add the system property `-Djavamelody.log=true`
 
@@ -794,6 +794,8 @@ Or if JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco, download this [aw
 Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.71_, you can also publish the same metrics to [Datadog](https://www.datadoghq.com/). Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Datadog dashboards will allow custom visualizations. The names of metrics in Datadog are like `javamelody.metricName`. Metrics also include `host` and `application` as tags.
 
 To enable sending the metrics, add a parameter `datadog-api-key` with your api key in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.datadog-api-key=9775a026f1ca7d1c6c5af9d94d9595a4`.
+
+By default, the metrics will be sent to `api.datadoghq.com`. If you want to use another Datadog api host, such as `api.datadoghq.eu`, add a parameter `datadog-api-host`. For example in system properties: `-Djavamelody.datadog-api-host=api.datadoghq.eu`.
 
 ## Sending metrics to StatsD ##
 

@@ -795,7 +795,7 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
 
 To enable sending the metrics, add a parameter `datadog-api-key` with your api key in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.datadog-api-key=9775a026f1ca7d1c6c5af9d94d9595a4`.
 
-By default, the metrics will be sent to `api.datadoghq.com`. If you want to use another Datadog api host, such as `api.datadoghq.eu`, add a parameter `datadog-api-host`. For example in system properties: `-Djavamelody.datadog-api-host=api.datadoghq.eu`.
+By default, the metrics will be sent to `api.datadoghq.com`. _Since 1.87_, if you want to use another Datadog api host, such as `api.datadoghq.eu`, add a parameter `datadog-api-host`. For example in system properties: `-Djavamelody.datadog-api-host=api.datadoghq.eu`.
 
 ## Sending metrics to StatsD ##
 

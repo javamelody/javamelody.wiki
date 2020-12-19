@@ -148,7 +148,7 @@ conf/Catalina/localhost of Tomcat as in the following example:
 ```
 
 The optional parameters `resolution-seconds`, `storage-directory`, `log`, `warning-threshold-millis`,
-`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `cloudwatch-namespace`, `datadog-api-key`, `datadog-api-host`, `statsd-address` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
+`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `cloudwatch-namespace`, `datadog-api-key`, `datadog-api-host`, `statsd-address`, `statsd-prefix` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
 
 They have the same effects on the collect server than those of a monitored application as written in the [UserGuide](UserGuide#6-optional-parameters). In particular the parameter `resolution-seconds` defines the period of calls to urls of applications from collect server and the resolution of charts in the monitoring. Logs such as connect exceptions are printed in the standard output of the server, and to have more logs you can add the system property `-Djavamelody.log=true`
 
@@ -802,6 +802,8 @@ By default, the metrics will be sent to `api.datadoghq.com`. _Since 1.87_, if yo
 Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.70_, you can also publish the same metrics to [StatsD](https://github.com/etsy/statsd), if you have a StatsD daemon installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter). The names of metrics are like `javamelody.appContext.hostName.metricName`, so you will be able to filter metrics, for example for one application deployed to several hosts.
 
 To enable sending the metrics, add a parameter `statsd-address` with hostname:port of the StatsD daemon, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.statsd-address=11.22.33.44:8125`.
+
+_Since 1.87_, if you want another prefix than `javamelody.appContext.hostName.` for the metric names, you can add a parameter `statsd-prefix`. For example in system properties: `-Djavamelody.statsd-prefix=javamelody.`
 
 ## Exposing metrics to Prometheus ##
 

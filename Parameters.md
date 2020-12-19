@@ -53,6 +53,7 @@ For features needing JavaMelody parameters, here is a summary.
 | datadog-api-key | _Since 1.69_, publish metrics to [Datadog](https://www.datadoghq.com/) | | [doc](UserGuideAdvanced#sending-metrics-to-datadog) |
 | datadog-api-host | _Since 1.87_, Datadog api host such as `api.datadoghq.eu` | api.datadoghq.com | [doc](UserGuideAdvanced#sending-metrics-to-datadog) |
 | statsd-address | _Since 1.70_, publish metrics to [StatsD](https://github.com/etsy/statsd) | | [doc](UserGuideAdvanced#sending-metrics-to-statsd) |
+| statsd-prefix | _Since 1.87_, prefix for the metric names in StatsD | javamelody.context.host. | [doc](UserGuideAdvanced#sending-metrics-to-statsd) |
 | jmx-expose-enabled | Exposes javamelody mbeans with aggregated data statistics data | false | [doc](UserGuideAdvanced#exposing-data-as-jmx-mbeans) |
 | heap-dump-s3-bucketname | _Since 1.77_, send heap dumps to [AWS S3](https://aws.amazon.com/s3/) | | [doc](UserGuideAdvanced#upload-heap-dumps-to-aws-s3) |
 | plugin-authentication-disabled | In Jenkins, Liferay, JIRA, Confluence or Bamboo plugins, disables native authentication to allow http access from the collect server | false | [doc](UserGuideAdvanced#5-security-with-a-collect-server) |

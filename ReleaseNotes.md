@@ -5,7 +5,8 @@
  * fix html page truncated when using [Real User Monitoring](UserGuide#18-real-user-monitoring) with the javamelody parameter `rum-enabled` and when the content length of the reponse is set ([PR 964](../pull/964), thanks to _Craig Andrews_).
  * fix [JENKINS-63974](https://issues.jenkins-ci.org/browse/JENKINS-63974), NPE when shutting down Jenkins
  * fix [JENKINS-64074](https://issues.jenkins-ci.org/browse/JENKINS-64074), links in the Administer page categorized in "Status Information"
- * add new javamelody parameter `datadog-api-host` for specifying Datadog base API host such as `api.datadoghq.eu` (`api.datadoghq.com` by default, [PR 971](../pull/971), thanks to _Michal Kebrt_).
+ * added new javamelody parameter `datadog-api-host` for specifying Datadog base API host such as `api.datadoghq.eu` (`api.datadoghq.com` by default, see [doc](UserGuideAdvanced#sending-metrics-to-datadog), [PR 971](../pull/971), thanks to _Michal Kebrt_).
+ * added new javamelody parameter `statsd-prefix` for the prefix of the metric names in StatsD (`javamelody.context.host.` by default, see [doc](UserGuideAdvanced#sending-metrics-to-statsd), [PR 970](../pull/970), thanks to _Michal Kebrt_).
 
 ### 1.86.0 ###
 

@@ -10,7 +10,8 @@
  * in the [javamelody-spring-boot-starter](SpringBootStarter), added `@ConditionalOnMissingBean` on `SchedulerFactoryBeanCustomizer` ([PR 973](../pull/973), thanks to _opera4130_).
  * added new javamelody parameter `datadog-api-host` for specifying Datadog base API host such as `api.datadoghq.eu` (`api.datadoghq.com` by default, see [doc](UserGuideAdvanced#sending-metrics-to-datadog), [PR 971](../pull/971), thanks to _Michal Kebrt_).
  * added new javamelody parameter `statsd-prefix` for the prefix of the metric names in StatsD (`javamelody.context.host.` by default and where context and host gets replaced by the actual values, see [doc](UserGuideAdvanced#sending-metrics-to-statsd), [PR 970](../pull/970), thanks to _Michal Kebrt_).
- * added Dutch Translations ([1972369](../commit/1972369), thanks to _Joris_)
+ * added Dutch Translations (language "nl", [1972369](../commit/1972369), thanks to _Joris_)
+ * added Chinese traditional (Taïwan), (language "zh-TW", [63dd373](../commit/63dd373), thanks to _Jack_)
 
 ### 1.86.0 ###
 

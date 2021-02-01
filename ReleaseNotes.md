@@ -14,6 +14,7 @@
  * added new javamelody parameter `statsd-prefix` for the prefix of the metric names in StatsD (`javamelody.context.host.` by default and where context and host gets replaced by the actual values, see [doc](UserGuideAdvanced#sending-metrics-to-statsd), [PR 970](../pull/970), thanks to _Michal Kebrt_).
  * added Dutch translations (language "nl", [1972369](../commit/1972369), thanks to _Joris_)
  * added Chinese traditional (Taïwan) translations, (language "zh-TW", [63dd373](../commit/63dd373), thanks to _Jack_)
+ * updated Czech translations, (language "cs", [4cee901](../commit/4cee901), thanks to _Kamil Steinbach_)
  * To contribute in your own language, join the translation project at https://poeditor.com/join/project/QIaCp4bThS.
 
 ### 1.86.0 ###

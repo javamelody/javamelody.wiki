@@ -871,6 +871,7 @@ For example, the following JSP exports a counter of the cpu time of the JVM from
 
 ```jsp
 <%@ taglib uri="javamelody-prometheus" prefix="prometheus" %>
+<%@ page session="false"%>
 <%@ page contentType="text/plain; version=0.0.4;charset=UTF-8" %>
 <%@ page trimDirectiveWhitespaces="true" %>
 <prometheus:mbean jmxValue="java.lang:type=OperatingSystem.ProcessCpuTime" 

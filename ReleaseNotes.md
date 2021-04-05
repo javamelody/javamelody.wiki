@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ *
+
+### 1.87.0 ###
+
  * Drop support of Java 1.6. The minimum required Java version is 1.7 ([e12d9c7](../commit/e12d9c7)).
  * You can still use javamelody 1.86.0 for Java 1.6.
  * fix when using aggegrations of monitored applications in the optional collect server, hits counted twice and hits are increasing with all the hits of monitored applications each minute if the collect server is not restarted after adding the aggregation ([f77e5d6](../commit/f77e5d6), [93ac1b0](../commit/93ac1b0)).

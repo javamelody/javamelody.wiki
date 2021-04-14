@@ -34,7 +34,6 @@ If you have never used PayPal before, then the site will ask you about your cred
 |:-----------|:----------|
 | Rodrigo Herrera | $50 USD |
 | **2020**| |
-|:-----------|:----------|
 | Eric Delacombaz | $125 USD |
 | Damien Bourdette | €20 EUR |
 | [Stefan Haack](https://shaack.com/) | €25 EUR |

@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
- *
+ * fix [#1005](../issues/1005) 404 not found for some resources on Spring boot management endpoint.
+ * externalize some css and js (based on [PR 966](../pull/966), thanks to _Craig Andrews_)
 
 ### 1.87.0 ###
 

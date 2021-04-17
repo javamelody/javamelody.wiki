@@ -69,14 +69,14 @@ Example with the portal properties of Liferay Portal 7.2 from https://docs.lifer
 <!-- If you're using Liferay 6.2 and Tomcat 7 or below ; change maxTotal to maxActive -->
 <GlobalNamingResources>
 	<!-- Example using the HSQL database -->
-	<Resource name="jdbc/LiferayPool" auth="Container" type="javax.sql.DataSource" defaultAutoCommit="false"
+	<Resource name="jdbc/LiferayPool" auth="Container" type="javax.sql.DataSource"
 		url="jdbc:hsqldb:/opt/liferay/data/hsql/lportal" driverClassName="org.hsqldb.jdbc.JDBCDriver"
 		username="SA"
 		maxTotal="20" maxIdle="10" maxWait="10000"
 	/>
 
 	<!-- Example using the MySQL database -->
-	<Resource name="jdbc/LiferayPool" auth="Container" type="javax.sql.DataSource" defaultAutoCommit="false"
+	<Resource name="jdbc/LiferayPool" auth="Container" type="javax.sql.DataSource"
 		url="jdbc:mysql://localhost:3306/lportal?useUnicode=true&amp;characterEncoding=UTF-8"
 		driverClassName="com.mysql.jdbc.Driver"
 		username="root" password=""

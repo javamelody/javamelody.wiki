@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * fix [#1005](../issues/1005) 404 not found for some resources on Spring boot management endpoint.
+ * fix [#996](../issues/996) NPE logged when undeploying with WebLogic 12.2.1.4
  * externalize some css and js (based on [PR 966](../pull/966), thanks to _Craig Andrews_)
  * work towards Content-Security-Policy ([PR 1006](../pull/1006), [PR 1007](../pull/1007), [PR 1008](../pull/1008), [PR 1009](../pull/1009) thanks to _Craig Andrews_)
  * remove defaultAutoCommit attribute from datasource example for the [Liferay plugin](LiferayPlugin) ([#10](https://github.com/javamelody/liferay-javamelody/issues/10)).

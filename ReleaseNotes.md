@@ -8,6 +8,7 @@
  * work towards Content-Security-Policy ([PR 1006](../pull/1006), [PR 1007](../pull/1007), [PR 1008](../pull/1008), [PR 1009](../pull/1009) thanks to _Craig Andrews_)
  * remove defaultAutoCommit attribute from datasource example for the [Liferay plugin](LiferayPlugin) ([#10](https://github.com/javamelody/liferay-javamelody/issues/10)).
  * updated Chinese traditional (Taïwan) translations, (language "zh-TW", [ac883fa](../commit/ac883fa), thanks to _Jack_)
+ * In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), upgraded winstone/jetty (9.4.42.v20210604) and log4j ([bd0138b](../commit/bd0138b))
 
 ### 1.87.0 ###
 

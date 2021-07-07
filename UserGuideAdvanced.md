@@ -124,25 +124,25 @@ the monitoring of several applications (QA and production for example)
 and / or the monitoring of an application with several instances of servers (a cluster for example).
 So the reports, the storage and the charts are moved out of the monitored application to the collect server.
 
-Please note that the centralized collect server with javamelody.war only works if the [monitoring](UserGuide) already works with javamelody.jar in the target application at `http://<host>:<port>/<context>/monitoring`. An application must not be monitored from two collector servers.
+Please note that the centralized collect server with javamelody-collector-server.war only works if the [monitoring](UserGuide) already works with javamelody-core.jar or javamelody-spring-boot-starter in the target application at `http://<host>:<port>/<context>/monitoring`. An application must not be monitored from two collector servers.
 
 ### 1. War file of the webapp of monitoring ###
 
-Copy the javamelody.war file from [releases](../releases) to the centralized server.
-The javamelody.war file should be in general of the same version of monitoring
-as the version of the javamelody.jar file in the monitored application.
+Copy the javamelody-collector-server.war file from [releases](../releases) to the centralized server.
+The javamelody-collector-server.war file should be in general of the same version of monitoring
+as the version of the javamelody-core.jar file or javamelody-spring-boot-starter in the monitored application.
 
 ### 2. Deployment of the webapp of monitoring ###
 
 Note : An alternative which does not need an application server is described in the following chapter.
 
-Deploy the javamelody.war file in the application server of the centralized server.
+Deploy the javamelody-collector-server.war file in the application server of the centralized server.
 If it is Tomcat, you can write an xml context file named 'javamelody.xml' in the directory
 conf/Catalina/localhost of Tomcat as in the following example:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
-<Context docBase="<pathto>/javamelody.war" path="javamelody" reloadable="false" >
+<Context docBase="<pathto>/javamelody-collector-server.war" path="javamelody" reloadable="false" >
 	<Parameter name='javamelody.resolution-seconds' value='120' override='false'/>
 </Context>
 ```
@@ -160,34 +160,34 @@ If xml format is desired instead of java serialization as transport format betwe
 
 As an alternative to the deployment described in the last chapter for the webapp of monitoring in a java application
 server, it is possible to launch the [winstone](http://winstone.sourceforge.net) (LGPL) servlet container
-already included in the javamelody.war file.
-You only need to use the launch command "java -jar javamelody.war" and to specify in system properties each
+already included in the javamelody-collector-server.war file.
+You only need to use the launch command "java -jar javamelody-collector-server.war" and to specify in system properties each
 of the monitoring parameters detailed above.
 
 Examples:
 
 ```
-java -jar javamelody.war
-java -Djavamelody.resolution-seconds=120 -Djavamelody.log=true -jar javamelody.war
+java -jar javamelody-collector-server.war
+java -Djavamelody.resolution-seconds=120 -Djavamelody.log=true -jar javamelody-collector-server.war
 ```
 
 The settings of http ports, server mode, memory and logs can be done like this:
 
 ```
-java -server -Xmx128m -jar javamelody.war --httpPort=8080 --ajp13Port=8009 2>&1 >>javamelody.log
+java -server -Xmx128m -jar javamelody-collector-server.war --httpPort=8080 --ajp13Port=8009 2>&1 >>javamelody.log
 ```
 
 Other parameters exist for the servlet container. You can read them with:
 
 ```
-java -jar javamelody.war --usage
+java -jar javamelody-collector-server.war --usage
 ```
 
 On Linux and Unix, it is possible to launch this server as a daemon (in background) and with logs like this
 ([wikipedia](http://fr.wikipedia.org/wiki/Nohup)):
 
 ```
-nohup java -server -jar javamelody.war 0</dev/null 2>&1 >>javamelody.log &
+nohup java -server -jar javamelody-collector-server.war 0</dev/null 2>&1 >>javamelody.log &
 ```
 
 

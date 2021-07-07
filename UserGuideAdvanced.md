@@ -168,7 +168,7 @@ Examples:
 
 ```
 java -jar javamelody.war
-java -Djavamelody.resolution-seconds=120 -jar javamelody.war
+java -Djavamelody.resolution-seconds=120 -Djavamelody.log=true -jar javamelody.war
 ```
 
 The settings of http ports, server mode, memory and logs can be done like this:

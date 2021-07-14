@@ -6,6 +6,7 @@
  * added support for Eclipse OpenJ9 JVM heap dump [#1024](../issues/1024)
  * externalize some css and js (based on [PR 966](../pull/966), thanks to _Craig Andrews_)
  * work towards Content-Security-Policy ([PR 1006](../pull/1006), [PR 1007](../pull/1007), [PR 1008](../pull/1008), [PR 1009](../pull/1009), [PR 1030](../pull/1030) thanks to _Craig Andrews_ + fixes)
+ * added to enhance security, [Content-Security-Policy](https://content-security-policy.com/) is now enabled by default in the monitoring page. The parameter `content-security-policy-enabled` can be set to false to disable it. ([PR 1031](../pull/1031) thanks to _Craig Andrews_)
  * remove defaultAutoCommit attribute from datasource example for the [Liferay plugin](LiferayPlugin) ([#10](https://github.com/javamelody/liferay-javamelody/issues/10)).
  * updated Chinese traditional (Taïwan) translations, (language "zh-TW", [ac883fa](../commit/ac883fa), thanks to _Jack_)
  * In the [optional collect server](UserGuideAdvanced#optional-centralization-server-setup), upgraded winstone/jetty (9.4.42.v20210604, requires Java 8) and log4j ([bd0138b](../commit/bd0138b))

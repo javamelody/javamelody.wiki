@@ -8,7 +8,7 @@ And
   1. Fix [bugs](../issues)
   1. More unit tests
   1. More integration tests (all JDK/JRE and versions, all OS, all application servers and versions, all navigators)
-  1. **Translations** (Italian, Spanish...)
+  1. **Translations** (Spanish...)
   1. If the transaction isolation level is not read committed (unusual), display a warning about slowness or bugs
   1. Display the 100 latest slow requests for each counter (duration at severe level when they were executed), including user and http parameters
   1. Possibility to add graphics based on configurable MBeans values (such as business metrics)

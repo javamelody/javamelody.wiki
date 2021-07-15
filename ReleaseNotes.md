@@ -1,5 +1,9 @@
 ### Next release (master) ###
 
+ *
+
+### 1.88.0 ###
+
  * fix [#1025](../issues/1025) Missing property descriptions from spring-configuration-metadata.json.
  * fix [#1005](../issues/1005) 404 not found for some resources on Spring boot management endpoint.
  * fix [#996](../issues/996) NPE logged when undeploying with WebLogic 12.2.1.4

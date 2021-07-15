@@ -32,6 +32,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2021**| |
 |:-----------|:----------|
+| Goran Jakovljević | €15 EUR |
 | Rodrigo Herrera | $50 USD |
 | **2020**| |
 | Eric Delacombaz | $125 USD |

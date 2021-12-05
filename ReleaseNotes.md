@@ -1,6 +1,6 @@
 ### Next release (master) ###
 
- *
+ * fix Hibernate criteria query naming ([PR 1049](../pull/1049), thanks to [Fabio](https://github.com/xfh))
 
 ### 1.88.0 ###
 

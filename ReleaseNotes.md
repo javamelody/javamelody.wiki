@@ -1,7 +1,7 @@
 ### Next release (master) ###
 
  * fix Hibernate criteria query naming ([PR 1049](../pull/1049), thanks to [Fabio](https://github.com/xfh))
- * Http sessions with changed ids are removed from sessions page when one of them terminates ([PR 934](../pull/934), thanks to [lmalmeida](https://github.com/lmalmeida))
+ * fix [#933](../issues/933) Http sessions with changed ids are removed from sessions page when one of them terminates ([PR 934](../pull/934), thanks to [lmalmeida](https://github.com/lmalmeida))
 
 ### 1.88.0 ###
 

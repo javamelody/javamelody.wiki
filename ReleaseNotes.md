@@ -1,5 +1,6 @@
 ### Next release (master) ###
 
+ * upgrade Log4j 2 in the optional javamelody [collect server](UserGuideAdvanced#optional-centralization-server-setup) for CVE-2021-44228.
  * fix Hibernate criteria query naming ([PR 1049](../pull/1049), thanks to [Fabio](https://github.com/xfh))
  * fix [#933](../issues/933) Http sessions with changed ids are removed from sessions page when one of them terminates ([PR 934](../pull/934), thanks to [lmalmeida](https://github.com/lmalmeida))
 

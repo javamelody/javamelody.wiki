@@ -1,5 +1,7 @@
 ### Next release (master) ###
 
+ * fix connections_used_count in [metrics for Prometheus](UserGuideAdvanced#exposing-metrics-to-prometheus) ([PR 1097](../pull/1097), thanks to _Michele Preti_).
+
 ### 1.90.0 ###
 
  * upgrade Log4j 2 to 2.16.0 in the optional javamelody [collect server](UserGuideAdvanced#optional-centralization-server-setup) for CVE-2021-45046.

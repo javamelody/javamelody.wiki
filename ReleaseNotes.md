@@ -1,6 +1,7 @@
 ### Next release (master) ###
 
  * fix connections_used_count in [metrics for Prometheus](UserGuideAdvanced#exposing-metrics-to-prometheus) ([PR 1097](../pull/1097), thanks to _Michele Preti_).
+ * fix [#1094](../issues/1094) Incorrect "used jdbc connections" when using Spring JdbcTemplate.queryForStream
 
 ### 1.90.0 ###
 

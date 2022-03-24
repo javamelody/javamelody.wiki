@@ -2,6 +2,7 @@
 
  * fix connections_used_count in [metrics for Prometheus](UserGuideAdvanced#exposing-metrics-to-prometheus) ([PR 1097](../pull/1097), thanks to _Michele Preti_).
  * fix [#1094](../issues/1094) Incorrect "used jdbc connections" when using Spring JdbcTemplate.queryForStream
+ * fix [JENKINS-66855](https://issues.jenkins.io/browse/JENKINS-66855) Periodic LinkageError / NoClassDefFoundError in Jenkins node
 
 ### 1.90.0 ###
 

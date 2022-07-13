@@ -548,9 +548,9 @@ EmbeddedServer.start(8080, parameters);
 
 When running you application with embedded JavaMelody, open http://localhost:8080 to browse the monitoring reports.
 
-## Spring-boot app ##
+## Quarkus ##
 
-Moved to the [Spring Boot Starter](SpringBootStarter) page.
+To monitor a [Quarkus](https://quarkus.io) app, see [this page](Quarkus).
 
 ## Debugging logs ##
 

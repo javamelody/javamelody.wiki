@@ -31,3 +31,5 @@ quarkus.datasource.jdbc.url=jdbc:h2:mem:default;DB_CLOSE_DELAY=-1?driver=org.h2.
 Now also the database and possible SQL executions should be seen in JavaMelody.
 
 - JavaMelody parameters could be added in system properties, like authentication on the monitoring page: see [Optional parameters](UserGuide#6-optional-parameters)
+
+(based on https://creatinggreatsoftware.blogspot.com/2022/02/setup-javamelody-for-quarkus.html)

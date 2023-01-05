@@ -1,4 +1,4 @@
-### [Home](./Home) ###
+### [Home] ###
 ### [Screenshots](./Screenshots#charts) ###
 ### [Demo](./Demo) ###
 ### [Donate](./Donate) ###

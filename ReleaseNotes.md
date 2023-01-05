@@ -1,3 +1,5 @@
+Releases are available [in github](../releases) or [in Maven](https://search.maven.org/search?q=g:net.bull.javamelody).
+
 ### Next release (master) ###
 
 ### 1.91.0 ###

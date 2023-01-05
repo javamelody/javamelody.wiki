@@ -1,4 +1,4 @@
-Releases are available [in github](../releases) or [in Maven](https://search.maven.org/search?q=g:net.bull.javamelody).
+Releases are available [in github releases](../releases) or [in Maven Central](https://search.maven.org/search?q=g:net.bull.javamelody).
 
 ### Next release (master) ###
 

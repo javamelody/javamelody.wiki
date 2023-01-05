@@ -1,10 +1,10 @@
 ### [[Home|Home]] ###
-### [[Screenshots#charts|Screenshots]] ###
+### [[Screenshots|Screenshots#charts]] ###
 ### [[Demo|Demo]] ###
 ### [[Donate|Donate]] ###
 
-### [[UserGuide|User's guide]] ###
-### [[ReleaseNotes|Release notes]] ###
+### [[User's guide|UserGuide|]] ###
+### [[Release notes|ReleaseNotes]] ###
 ### [[../releases|Releases]] ###
 ### [[../issues|Issues]] ###
 

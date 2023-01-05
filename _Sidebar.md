@@ -5,8 +5,8 @@
 
 ### [[User's guide|UserGuide|]] ###
 ### [[Release notes|ReleaseNotes]] ###
-### [[../releases|Releases]] ###
-### [[../issues|Issues]] ###
+### [[Releases|../releases]] ###
+### [[Issues|../issues]] ###
 
 ***
 * [[JavaMelody users' group|http://groups.google.com/group/javamelody]]

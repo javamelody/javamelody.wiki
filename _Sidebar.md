@@ -1,20 +1,20 @@
 ### [[Home|Home]] ###
-### [Screenshots](Screenshots#charts) ###
+### [[Screenshots#charts|Screenshots]] ###
 ### [[Demo|Demo]] ###
-### [Donate](Donate) ###
+### [[Donate|Donate]] ###
 
-### [User's guide](UserGuide) ###
-### [Release notes](ReleaseNotes) ###
-### [Releases](../releases) ###
-### [Issues](../issues) ###
+### [[UserGuide|User's guide]] ###
+### [[ReleaseNotes|Release notes]] ###
+### [[../releases|Releases]] ###
+### [[../issues|Issues]] ###
 
 ***
-* [JavaMelody users' group](http://groups.google.com/group/javamelody)
-* [Real case 1](RealCase1)
-* [Real case 2](RealCase2)
-* [Real case 3](RealCase3)
-* [Advanced user's guide](UserGuideAdvanced)
-* [External API](ExternalAPI)
-* [JavaMelody on the Internet](JavaMelodyOnTheInternet)
-* [Developer's guide](DevGuide)
-* [To do](TODO)
+* [[http://groups.google.com/group/javamelody|JavaMelody users' group]]
+* [[RealCase1|Real case 1]]
+* [[RealCase2|Real case 2]]
+* [[RealCase3|Real case 3]]
+* [[UserGuideAdvanced|Advanced user's guide]]
+* [[ExternalAPI|External API]]
+* [[JavaMelodyOnTheInternet|JavaMelody on the Internet]]
+* [[DevGuide|Developer's guide]]
+* [[TODO|To do]]

@@ -2,6 +2,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (master) ###
 
+ * Improve word wrap for ultra long ?,?,? parameters ([PR 1100](../pull/1100), thanks to _Roland Praml _).
+
 ### 1.91.0 ###
 
  * fix [#1094](../issues/1094) Incorrect "used jdbc connections" when using Spring JdbcTemplate.queryForStream

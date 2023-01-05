@@ -1,10 +1,10 @@
-### [Home](Home) ###
-### [Screenshots](Screenshots#charts) ###
-### [Demo](Demo) ###
-### [Donate](Donate) ###
+### [Home](./Home) ###
+### [Screenshots](./Screenshots#charts) ###
+### [Demo](./Demo) ###
+### [Donate](./Donate) ###
 
-### [User's guide](UserGuide) ###
-### [Release notes](ReleaseNotes) ###
+### [User's guide](./UserGuide) ###
+### [Release notes](./ReleaseNotes) ###
 ### [Releases](../releases) ###
 ### [Issues](../issues) ###
 

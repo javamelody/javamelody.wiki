@@ -1,6 +1,6 @@
 ### [Home](Home) ###
 ### [Screenshots](./Screenshots#charts) ###
-### [Demo](/Demo) ###
+### [Demo](wiki/Demo) ###
 ### [Donate](./Donate) ###
 
 ### [User's guide](./UserGuide) ###

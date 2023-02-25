@@ -2,6 +2,10 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (master) ###
 
+ *
+
+### 1.92.0 ###
+
  * fix [#1131](../issues/1131) rebinding datasource failed and SQL statistics not available since Tomcat 8.5.83 and since Tomcat 9.0.67 ([PR 1135](../pull/1135), thanks to _Joerg Delker_).
  * Improve word wrap for ultra long ?,?,? parameters ([PR 1100](../pull/1100), thanks to _Roland Praml_).
 

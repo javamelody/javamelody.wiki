@@ -8,6 +8,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  * fix [#1149](../issues/1149) CDI beans annotated with @monitored are not automtically monitored
  * fix [#1153](../issues/1153) Weblogic NPE when stopping
+ * fix IllegalStateException & ClassCastException when reading corrupted statistics (gz) files ([PR 1144](../pull/1144), thanks to _alireza-kasraei_).
 
 ### 1.92.0 ###
 

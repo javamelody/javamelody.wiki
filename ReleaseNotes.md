@@ -4,6 +4,10 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  *
 
+### Next release (1.x) javamelody-core 1.92.1 ###
+
+ * fix [#1149 ](../issues/1149 ) CDI beans annotated with @monitored are not automtically monitored
+
 ### 1.92.0 ###
 
  * fix [#1131](../issues/1131) rebinding datasource failed and SQL statistics not available since Tomcat 8.5.83 and since Tomcat 9.0.67 ([PR 1135](../pull/1135), thanks to _Joerg Delker_).

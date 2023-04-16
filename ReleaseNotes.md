@@ -4,7 +4,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  *
 
-### Next release (1.x) 1.92.1 ###
+### Next release (1.x) 1.93.0 ###
 
  * fix [#1149](../issues/1149) CDI beans annotated with @monitored are not automtically monitored
  * fix [#1153](../issues/1153) Weblogic NPE when stopping

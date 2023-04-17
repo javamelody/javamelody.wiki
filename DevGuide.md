@@ -65,7 +65,7 @@ This is an internal reminder of the steps of the release process.
     * login https://plugins.atlassian.com/plugins/net.bull.javamelody
     * add version from [releases](https://github.com/javamelody/jira-confluence-javamelody/releases)
   * **liferay plugin**
-    * Login and [Add new version](https://web.liferay.com/web/evernat/developer-apps) from [releases](https://github.com/javamelody/liferay-javamelody/releases) to the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285)
+    * ~~Login and [Add new version](https://web.liferay.com/web/evernat/developer-apps) from [releases](https://github.com/javamelody/liferay-javamelody/releases) to the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285)~~
   * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
   * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies) and in [SpringBootStarter](SpringBootStarter)
   * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html)), maintainer : [Sergio Michels](https://github.com/sergiomichels)

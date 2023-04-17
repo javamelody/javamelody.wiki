@@ -129,14 +129,13 @@ Please note that the centralized collect server with javamelody-collector-server
 ### 1. War file of the webapp of monitoring ###
 
 Copy the javamelody-collector-server.war file from [releases](../releases) to the centralized server.
-The javamelody-collector-server.war file should be in general of the same version of monitoring
-as the version of the javamelody-core.jar file or javamelody-spring-boot-starter in the monitored application.
+Note : If you use javamelody 2.x for Jakarta EE in your monitored application, get the latest javamelody-collector-server.war file from 1.x releases which is compatible with javamelody 2.x. 
 
 ### 2. Deployment of the webapp of monitoring ###
 
 Note : An alternative which does not need an application server is described in the following chapter.
 
-Deploy the javamelody-collector-server.war file in the application server of the centralized server.
+Deploy the javamelody-collector-server.war file in the Java EE application server of your choice, such as [Tomcat 9](https://tomcat.apache.org/download-90.cgi).
 If it is Tomcat, you can write an xml context file named 'javamelody.xml' in the directory
 conf/Catalina/localhost of Tomcat as in the following example:
 

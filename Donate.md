@@ -32,8 +32,10 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 ### Donators ###
 
-| **2021**| |
+| **2023**| |
 |:-----------|:----------|
+| Daniele Baggio | €10 EUR |
+| **2021**| |
 | Goran Jakovljević | €15 EUR |
 | Rodrigo Herrera | $50 USD |
 | **2020**| |

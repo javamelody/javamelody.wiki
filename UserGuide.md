@@ -983,7 +983,13 @@ If you don't have Maven, the jar files can be found in "[Download](../releases)"
 If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is included transitively with javamelody-core), and optionally `itext` to add PDF export, in your `pom.xml` like this:
 
 ```xml
-<!-- javamelody-core -->
+<!-- javamelody-core for Jakarta EE such as Tomcat 10 -->
+<dependency>
+	<groupId>net.bull.javamelody</groupId>
+	<artifactId>javamelody-core</artifactId>
+	<version>2.0.0</version>
+</dependency>
+<!-- or javamelody-core for Java EE such as Tomcat 9 -->
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-core</artifactId>

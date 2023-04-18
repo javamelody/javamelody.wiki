@@ -4,9 +4,17 @@ The [JavaMelody Spring Boot Starter](../tree/master/javamelody-spring-boot-start
 
 See the [example project](../tree/master/javamelody-for-spring-boot) for a demonstration.
 
-JavaMelody 2.0.0 is pending release for a Spring Boot 3 app.
+To integrate JavaMelody in a Spring Boot 3 app, simply add the following dependency to your Maven pom.xml:
 
-To integrate JavaMelody in a Spring Boot 2 app, simply add the following dependency to your Maven pom.xml:
+```xml
+<dependency>
+	<groupId>net.bull.javamelody</groupId>
+	<artifactId>javamelody-spring-boot-starter</artifactId>
+	<version>2.0.0</version>
+</dependency>
+```
+
+or in a Sprint Boot 2 app:
 
 ```xml
 <dependency>

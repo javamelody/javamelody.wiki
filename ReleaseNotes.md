@@ -2,7 +2,14 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (master) ###
 
- *
+ * 
+
+### 2.0.0 ###
+
+ * This is a major release with breaking changes.
+ * [#1146](../issues/1146) Migrate javamelody-core to Jakarta EE such as Tomcat 10. If you use Java EE such as Tomcat 9, then use instead the latest javamelody-core 1.x which is still maintained.
+ * [#1143](../issues/1143) Migrate javamelody-spring-boot-starter to Spring Boot 3. If you use Spring Boot 2, then use instead the latest javamelody-spring-boot-starter 1.x which is still maintained.
+ * If you use the optional javamelody collector server, then use the latest javamelody-collector-server 1.x release, since there is no javamelody-collector-server 2.x released at the moment. It is still compatible with javamelody-core 2.x and with javamelody-spring-boot-starter 2.x.
 
 ### 1.94.0 ###
 

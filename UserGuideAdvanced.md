@@ -524,9 +524,9 @@ The `ClassLoader` in application servers is a complex subject. In consequence :
 
 ## Embedding JavaMelody in a standalone app ##
 
-In general, JavaMelody is installed in a webapp with a server such as Tomcat. But if you want to monitor a standalone application (non webapp and no server), you can embed JavaMelody with a Jetty Server in your application. For that:
+In general, JavaMelody is installed in a webapp with a server such as Tomcat. But if you want to monitor a standalone application (non webapp and no server), you can embed JavaMelody with a Tomcat Server in your application. For that:
 
-  * Add Jetty, and JavaMelody with JRobin dependencies in you application. If you use Maven, you can copy dependencies from this [pom.xml](../blob/master/javamelody-for-standalone/pom.xml).
+  * Add Tomcat, and JavaMelody with JRobin dependencies in you application. If you use Maven, you can copy dependencies from this [pom.xml](../blob/master/javamelody-for-standalone/pom.xml).
   * Then, copy this example of [EmbeddedServer](../blob/master/javamelody-for-standalone/src/main/java/net/bull/javamelody/EmbeddedServer.java) class in your application.
   * And you can start the server [like this](../blob/master/javamelody-for-standalone/src/main/java/example/Main.java). For example, add the following in the main class of your application:
 

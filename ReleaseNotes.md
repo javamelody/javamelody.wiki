@@ -1,9 +1,5 @@
 Releases are available [in github releases](../releases) or [in Maven Central](https://search.maven.org/search?q=g:net.bull.javamelody).
 
-### Next release (master) ###
-
- * 
-
 ### Next release (1.x) ###
 
  * fix [JENKINS-70279](https://issues.jenkins.io/browse/JENKINS-70279) 404 errors for links in the node's monitoring page

@@ -23,10 +23,12 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 ### GitHub sponsors ###
 
-| **2022**| |
+| **2023**| |
+| kivan-mih | |
 |:-----------|:----------|
+| **2022**| |
 | [GitHub](https://github.com/github) | $550 USD |
-| **2020**| |
+| **Past sponsors (2020)**| |
 | Eugene Kortov | May |
 | Private sponsor | May |
 

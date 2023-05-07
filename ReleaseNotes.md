@@ -2,7 +2,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (1.x) ###
 
- * fix [JENKINS-70279](https://issues.jenkins.io/browse/JENKINS-70279) 404 errors for links in the node's monitoring page
+ * fix [JENKINS-70279](https://issues.jenkins.io/browse/JENKINS-70279) In the Jenkins monitoring plugin, 404 errors for links in the node's monitoring page
+ * fix [JENKINS-69785](https://issues.jenkins.io/browse/JENKINS-69785) In the Jenkins monitoring plugin, the "build queue length" graph of the monitoring agents page now counts all items including blocked items, instead of just buildable items.
 
 ### 2.0.0 ###
 

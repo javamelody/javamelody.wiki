@@ -1,6 +1,6 @@
 # Atlassian JIRA, Confluence and Bamboo Plugin #
 
-**Attention**: The plugin managers may say that the latest javamelody versions are incompatible, but in fact they are certainly compatible as displayed on the [plugin history page](https://marketplace.atlassian.com/plugins/net.bull.javamelody/versions).
+**Attention**: The plugin managers may say that the latest javamelody versions are incompatible, but in fact they are certainly compatible as displayed on the [plugin history page](https://marketplace.atlassian.com/apps/20909/javamelody-monitoring-plugin/version-history).
 
 For Bitbucket, see the [next chapter](#Bitbucket). For information on the data center use case with several nodes, see the [Atlassian Data Center](#atlassian-data-center) chapter.
 

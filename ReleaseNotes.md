@@ -1,8 +1,12 @@
 Releases are available [in github releases](../releases) or [in Maven Central](https://search.maven.org/search?q=g:net.bull.javamelody).
 
-### Next release ###
+### Next release (2.x) ###
 
- * 
+ * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([867c282](../commit/867c2827bbd6e0301b645340d7e590acb5a710be))
+
+### Next release (1.x) ###
+
+ * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([e1d2133](../commit/e1d2133632f4b42d3b2f4a26e5473d0fa5cbf72c))
 
 ### 1.94.1 (Jenkins monitoring plugin) ###
 

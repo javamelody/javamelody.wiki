@@ -3,12 +3,12 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (2.x) ###
 
  * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([867c282](../commit/867c2827bbd6e0301b645340d7e590acb5a710be))
- * fix [#1121](../issues/1121) Number of hits grows exponentially in the javamelody collector, when using the Spring Boot management port ([5caa82f](../commit/5caa82f))
+ * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([5caa82f](../commit/5caa82f))
 
 ### Next release (1.x) ###
 
  * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([e1d2133](../commit/e1d2133632f4b42d3b2f4a26e5473d0fa5cbf72c))
- * fix [#1121](../issues/1121) Number of hits grows exponentially in the javamelody collector, when using the Spring Boot management port ([fd52e41](../commit/fd52e41))
+ * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([fd52e41](../commit/fd52e41))
 
 ### 1.94.1 (Jenkins monitoring plugin) ###
 

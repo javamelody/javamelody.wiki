@@ -2,14 +2,16 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([867c282](../commit/867c2827bbd6e0301b645340d7e590acb5a710be))
+ * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([867c282](../commit/867c282))
  * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([5caa82f](../commit/5caa82f))
+ * fix [#1141](../issues/1141) no sql stats on Glassfih/Payara when using some configurations ([50640bc](../commit/50640bc))
  * Enhancement: In the optional javamelody collector, allow to have query parameters in the URLs of the monitored instances [#1107](../issues/1107).
 
 ### Next release (1.x) ###
 
- * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([e1d2133](../commit/e1d2133632f4b42d3b2f4a26e5473d0fa5cbf72c))
+ * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([e1d2133](../commit/e1d2133))
  * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([fd52e41](../commit/fd52e41))
+ * fix [#1141](../issues/1141) no sql stats on Glassfih/Payara when using some configurations ([ae943e5](../commit/ae943e5))
  * Enhancement: In the optional javamelody collector, allow to have query parameters in the URLs of the monitored instances [#1107](../issues/1107).
 
 ### 1.94.1 (Jenkins monitoring plugin) ###

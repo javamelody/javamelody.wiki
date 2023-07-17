@@ -756,7 +756,7 @@ To enable sending the metrics, add a parameter `influxdb-url` with the url and `
 
 For example in system properties: `-Djavamelody.influxdb-url=http://11.22.33.44:8086/write?db=mydb&rp=myretentionpolicy` (`db` is required and `rp` is optional: it will use the DEFAULT retention policy if not specified).
 
-If the InfluxDB server requires basic authentication, include the username and password in the configured URL. For example: `-Djavamelody.influxdb-url=http://myusername:mypassword@11.22.33.44:8086/write?db=mydb`.
+_Since 1.95 and 2.1_, if the InfluxDB server requires basic authentication, include the username and password in the configured URL. For example: `-Djavamelody.influxdb-url=http://myusername:mypassword@11.22.33.44:8086/write?db=mydb`.
 
 Or if the InfluxDB server requires an api token instead of basic authentication, include the api token in the `influxdb-api-token` parameter. For example: `-Djavamelody.influxdb-api-token=...`
 

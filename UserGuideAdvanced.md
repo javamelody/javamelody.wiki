@@ -758,7 +758,7 @@ For example in system properties: `-Djavamelody.influxdb-url=http://11.22.33.44:
 
 _Since 1.95 and 2.1_, if the InfluxDB server requires basic authentication, include the username and password in the configured URL. For example: `-Djavamelody.influxdb-url=http://myusername:mypassword@11.22.33.44:8086/write?db=mydb`.
 
-Or if the InfluxDB server requires an api token instead of basic authentication, include the api token in the `influxdb-api-token` parameter. For example: `-Djavamelody.influxdb-api-token=...`
+Or if the InfluxDB server requires an api token instead of basic authentication, include the api token with the `influxdb-api-token` parameter. For example: `-Djavamelody.influxdb-api-token=...`
 
 ## Sending metrics to AWS CloudWatch ##
 

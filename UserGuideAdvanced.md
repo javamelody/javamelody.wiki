@@ -147,7 +147,7 @@ conf/Catalina/localhost of Tomcat as in the following example:
 ```
 
 The optional parameters `resolution-seconds`, `storage-directory`, `log`, `warning-threshold-millis`,
-`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `cloudwatch-namespace`, `datadog-api-key`, `datadog-api-host`, `statsd-address`, `statsd-prefix` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
+`severe-threshold-millis`, `allowed-addr-pattern`, `authorized-users`, `graphite-address`, `influxdb-url`, `influxdb-api-token`, `cloudwatch-namespace`, `datadog-api-key`, `datadog-api-host`, `statsd-address`, `statsd-prefix` can be added in the xml context file of the collect server with the prefix `javamelody`. They can also be added as system properties with the prefix `javamelody`.
 
 They have the same effects on the collect server than those of a monitored application as written in the [UserGuide](UserGuide#6-optional-parameters). In particular the parameter `resolution-seconds` defines the period of calls to urls of applications from collect server and the resolution of charts in the monitoring. Logs such as connect exceptions are printed in the standard output of the server, and to have more logs you can add the system property `-Djavamelody.log=true`
 
@@ -757,6 +757,8 @@ To enable sending the metrics, add a parameter `influxdb-url` with the url and `
 For example in system properties: `-Djavamelody.influxdb-url=http://11.22.33.44:8086/write?db=mydb&rp=myretentionpolicy` (`db` is required and `rp` is optional: it will use the DEFAULT retention policy if not specified).
 
 If the InfluxDB server requires basic authentication, include the username and password in the configured URL. For example: `-Djavamelody.influxdb-url=http://myusername:mypassword@11.22.33.44:8086/write?db=mydb`.
+
+Or if the InfluxDB server requires an api token instead of basic authentication, include the api token in the `influxdb-api-token` parameter. For example: `-Djavamelody.influxdb-api-token=...`
 
 ## Sending metrics to AWS CloudWatch ##
 

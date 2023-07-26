@@ -5,6 +5,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([867c282](../commit/867c282))
  * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([5caa82f](../commit/5caa82f))
  * fix [#1141](../issues/1141) no sql stats on Glassfih/Payara when using some configurations ([50640bc](../commit/50640bc))
+ * fix [#1165](../issues/1165) Latest IBM J9 JVM: MBeansAccessor.getThreadAllocatedBytes throws UnsupportedOperationException
  * Enhancement: In the optional javamelody collector, allow to have query parameters in the URLs of the monitored instances [#1107](../issues/1107).
  * When publishing metrics to InfluxDB and if you prefer an api token instead of basic authentication in the InfluxDB server, the api token can be set with the `influxdb-api-token` parameter. For example: `-Djavamelody.influxdb-api-token=...`. Basic authentication is still supported, including with InfluxDB 2.x [#1170](../issues/1170)
 
@@ -13,6 +14,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([e1d2133](../commit/e1d2133))
  * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([fd52e41](../commit/fd52e41))
  * fix [#1141](../issues/1141) no sql stats on Glassfih/Payara when using some configurations ([ae943e5](../commit/ae943e5))
+ * fix [#1165](../issues/1165) Latest IBM J9 JVM: MBeansAccessor.getThreadAllocatedBytes throws UnsupportedOperationException
  * Enhancement: In the optional javamelody collector, allow to have query parameters in the URLs of the monitored instances [#1107](../issues/1107).
  * When publishing metrics to InfluxDB and if you prefer an api token instead of basic authentication in the InfluxDB server, the api token can be set with the `influxdb-api-token` parameter. For example: `-Djavamelody.influxdb-api-token=...`. Basic authentication is still supported, including with InfluxDB 2.x [#1170](../issues/1170)
  * In the Liferay plugin, support Liferay 7.4+ ([PR 25](https://github.com/javamelody/liferay-javamelody/pull/25), thanks to _Ghenadii Batalski_)

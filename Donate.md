@@ -37,6 +37,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 | **2023**| |
 |:-----------|:----------|
 | Daniele Baggio | €10 EUR |
+| Vinu Elanjickal | $25 USD |
 | **2021**| |
 | Goran Jakovljević | €15 EUR |
 | Rodrigo Herrera | $50 USD |

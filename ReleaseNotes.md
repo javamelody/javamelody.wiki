@@ -2,6 +2,14 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ *
+
+### Next release (1.x) ###
+
+ *
+
+### 2.0.1 ###
+
  * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([867c282](../commit/867c282))
  * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([5caa82f](../commit/5caa82f))
  * fix [#1141](../issues/1141) no sql stats on Glassfih/Payara when using some configurations ([50640bc](../commit/50640bc))
@@ -9,7 +17,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * Enhancement: In the optional javamelody collector, allow to have query parameters in the URLs of the monitored instances [#1107](../issues/1107).
  * When publishing metrics to InfluxDB and if you prefer an api token instead of basic authentication in the InfluxDB server, the api token can be set with the `influxdb-api-token` parameter. For example: `-Djavamelody.influxdb-api-token=...`. Basic authentication is still supported, including with InfluxDB 2.x [#1170](../issues/1170)
 
-### Next release (1.x) ###
+### 1.95.0 ###
 
  * fix [#1102](../issues/1102) When javamelody is disabled in javamelody-spring-boot-starter, disable also javamelody when deployed as war in external servlet container ([e1d2133](../commit/e1d2133))
  * fix [#1121](../issues/1121) Number of hits grows exponentially in the optional javamelody collector, when using the Spring Boot management port ([fd52e41](../commit/fd52e41))

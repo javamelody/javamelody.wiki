@@ -987,13 +987,13 @@ If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is i
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-core</artifactId>
-	<version>2.0.0</version>
+	<version>2.0.1</version>
 </dependency>
 <!-- or javamelody-core for Java EE such as Tomcat 9 -->
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-core</artifactId>
-	<version>1.94.0</version>
+	<version>1.95.0</version>
 </dependency>
 <!-- itext, option to add PDF export -->
 <dependency>

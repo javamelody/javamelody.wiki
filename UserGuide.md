@@ -50,7 +50,7 @@ It allows to improve applications in QA and production and helps to:
   * verify the real improvement after optimizations
 
 Informations
-  * License: Apache-2.0 since v1.50, LGPL before v1.50
+  * License: [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0) since v1.50, LGPL before v1.50
   * URL: https://github.com/javamelody/javamelody/wiki
   * Java version required for execution: 1.7 or later since javamelody v1.87 (JDK or JRE or JRockit from Oracle or OpenJDK or J9 from IBM). Or Java 1.6 before javamelody v1.87.
   * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),

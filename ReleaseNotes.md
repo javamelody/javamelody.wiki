@@ -2,7 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- *
+ * fix activation-api must not have scope compile [2c9dfaa](../commit/2c9dfaa)
 
 ### Next release (1.x) ###
 

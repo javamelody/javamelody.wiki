@@ -3,10 +3,11 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (2.x) ###
 
  * fix dependency on activation-api must not have scope compile [2c9dfaa](../commit/2c9dfaa)
+ * improve some cases of http sessions management using HttpSessionIdListener#sessionIdChanged  [149a62d](../commit/149a62d)
 
 ### Next release (1.x) ###
 
- *
+ * 
 
 ### 2.0.1 ###
 

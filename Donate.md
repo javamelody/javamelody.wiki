@@ -36,6 +36,7 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 | **2023**| |
 |:-----------|:----------|
+| Josua Cornelius | €10 EUR |
 | Daniele Baggio | €10 EUR |
 | Vinu Elanjickal | $25 USD |
 | **2021**| |

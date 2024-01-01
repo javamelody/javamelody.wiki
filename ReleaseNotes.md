@@ -7,7 +7,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (1.x) ###
 
- * 
+ * fix [#32](https://github.com/javamelody/jira-confluence-javamelody/issues/32) in [JIRA/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), duplicate Monitoring menu entries in Confluence 8.5 but none pointing to javamelody
 
 ### 2.0.1 ###
 

@@ -1,4 +1,4 @@
-If you have a webapp monitored by JavaMelody, this pages documents how to get monitoring data using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this. (_Version 1.57 or later is needed._)
+If you have a webapp monitored by JavaMelody, this pages documents how to get monitoring data using scripts and how to send alerts based on thresholds. We will ask Jenkins for help with this.
 
 Note that if you need scripts and alerts about Jenkins master or slaves instead of a monitored webapp, see [this page](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring+Scripts).
 
@@ -7,7 +7,7 @@ Note that if you need scripts and alerts about Jenkins master or slaves instead 
 To run scripts and send alerts, you will need Jenkins:
 
 1. Download [jenkins.war](http://jenkins-ci.org/) and run it: `java -jar jenkins.war`
-2. Install the [Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring) (v1.57 or later): On the Jenkins home page, as a Jenkins administrator, click "Manage Jenkins", "Manage plugins", the "Available" tab, find the "Monitoring plugin" with the "Filter" box and check the box, click "Install without restart".
+2. Install the [Monitoring plugin](https://wiki.jenkins-ci.org/display/JENKINS/Monitoring): On the Jenkins home page, as a Jenkins administrator, click "Manage Jenkins", "Manage plugins", the "Available" tab, find the "Monitoring plugin" with the "Filter" box and check the box, click "Install without restart".
 3. To execute a script periodically in a Jenkins job, install the [Groovy plugin](https://wiki.jenkins-ci.org/display/JENKINS/Groovy+plugin): in the available plugins again, find and check "Groovy plugin", click "Install without restart".
 
 You can run groovy scripts with the **Jenkins script console**: click "Manage Jenkins" then "Script console", typically at http://server/jenkins/script

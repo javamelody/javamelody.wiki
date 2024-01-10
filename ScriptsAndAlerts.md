@@ -191,9 +191,44 @@ for (object in list) {
 }
 ```
 
+### Display current requests ###
+```
+import net.bull.javamelody.*;
+import net.bull.javamelody.internal.model.*;
+
+url = "http://myserver:8080/mywebapp/monitoring";
+// "now" may be not exactly the same on the remote host at this moment, impacting display of durations
+now = System.currentTimeMillis();
+entry = new RemoteCall(url).collectCurrentRequests().entrySet().iterator().next();
+currentRequests = entry.getValue();
+java = entry.getKey();
+threads = java.getThreadInformationsList();
+threadsMapById = new HashMap();
+for (thread in threads)
+  threadsMapById.put(thread.getId(), thread);
+for (currentRequest in currentRequests) {
+  println "remoteUser: " + currentRequest.getRemoteUser();
+  println "counter: " + currentRequest.getParentCounter().getName();
+  println "request: " + currentRequest.getCompleteRequestName();
+  println "duration until now: " + currentRequest.getDuration(now) + " ms";
+  println "totalChildDurationsSum: " + currentRequest.getTotalChildDurationsSum() + " ms";
+  println "totalChildHits: " + currentRequest.getTotalChildHits();
+  for (childRequest in currentRequest.getChildContexts()) {
+    println "  child counter: " + childRequest.getParentCounter().getName();
+    println "  child request: " + childRequest.getCompleteRequestName();
+    println "  child duration until now: " + childRequest.getDuration(now) + " ms";
+  }
+  thread = threadsMapById.get(currentRequest.getThreadId());
+  println "thread: " + thread.getName();
+  for (s in thread.getStackTrace())
+    println "  " + s;
+  println "";
+}
+```
+
 ### Other values ###
 
-You can also get other values, such as statistics, current requests, processes, database reports, opened connections, hotspots and more. See the [methods in the source](https://javamelody.ci.cloudbees.com/job/javamelody/site/xref/net/bull/javamelody/RemoteCall.html).
+You can also get other values, such as statistics, processes, database reports, opened connections, hotspots and more. See the [methods in the source](https://github.com/javamelody/javamelody/blob/master/javamelody-core/src/main/java/net/bull/javamelody/internal/model/RemoteCall.java).
 
 ## Alerts ##
 

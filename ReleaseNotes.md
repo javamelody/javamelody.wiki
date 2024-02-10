@@ -2,13 +2,13 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * fix dependency on activation-api must not have scope compile [2c9dfaa](../commit/2c9dfaa)
- * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view [6a7838f](../commit/6a7838f)
- * improve some cases of http sessions management using HttpSessionIdListener#sessionIdChanged  [149a62d](../commit/149a62d)
+ * fix dependency on activation-api must not have scope compile ([2c9dfaa](../commit/2c9dfaa))
+ * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view ([6a7838f](../commit/6a7838f))
+ * improve some cases of http sessions management using HttpSessionIdListener#sessionIdChanged  ([149a62d](../commit/149a62d))
 
 ### Next release (1.x) ###
 
- * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view [3243138](../commit/3243138)
+ * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view ([3243138](../commit/3243138))
  * fix [#32](https://github.com/javamelody/jira-confluence-javamelody/issues/32) in [JIRA/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), duplicate Monitoring menu entries in Confluence 8.5 but none pointing to javamelody
  * fix [#33](https://github.com/javamelody/jira-confluence-javamelody/issues/33) in [JIRA/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), "Error opening URI [hazelcast]" in Confluence 8.6.2, replaced by a warning in log.
  * fix [#6](https://github.com/javamelody/sonar-javamelody/issues/6) in [Sonar monitoring plugin](https://github.com/javamelody/javamelody/wiki/UserGuide#sonar-plugin), compatibility with Sonarqube 10.2 and later.

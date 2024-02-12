@@ -6,7 +6,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view ([6a7838f](../commit/6a7838f))
  * improve some cases of http sessions management using HttpSessionIdListener#sessionIdChanged  ([149a62d](../commit/149a62d))
 
-### Next release (1.x) ###
+### 1.98.0 ###
 
  * fix [#1199](../issues/1199) In the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), upgrade dependencies including jackson-databind which had vulnerabilities. jackson-databind is used when you have `cloudwatch-namespace` or `heap-dump-s3-bucketname` parameters in the optional collector server.
  * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view ([3243138](../commit/3243138))

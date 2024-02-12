@@ -60,7 +60,7 @@ This is an internal reminder of the steps of the release process.
     * https://oss.sonatype.org/ : log in, close and release to publish artefacts in Maven central
   * **update [Release notes](ReleaseNotes)** with version
   * **jenkins plugin** (https://plugins.jenkins.io/monitoring)
-    * edit release notes for version: https://github.com/jenkinsci/monitoring-plugin/releases
+    * add release from created tag with release notes for version: https://github.com/jenkinsci/monitoring-plugin/releases
   * **jira / confluence / bamboo / bitbucket plugin**
     * login https://plugins.atlassian.com/plugins/net.bull.javamelody
     * add version from [releases](https://github.com/javamelody/jira-confluence-javamelody/releases)

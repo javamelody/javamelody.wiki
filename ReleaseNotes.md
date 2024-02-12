@@ -10,8 +10,9 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  * fix [#1199](../issues/1199) In the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), upgrade dependencies including jackson-databind which had vulnerabilities. jackson-databind is used when you have `cloudwatch-namespace` or `heap-dump-s3-bucketname` parameters in the optional collector server.
  * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view ([3243138](../commit/3243138))
- * fix [#32](https://github.com/javamelody/jira-confluence-javamelody/issues/32) in [JIRA/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), duplicate Monitoring menu entries in Confluence 8.5 but none pointing to javamelody
  * fix [#33](https://github.com/javamelody/jira-confluence-javamelody/issues/33) in [JIRA/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), "Error opening URI [hazelcast]" in Confluence 8.6.2, replaced by a warning in log.
+ * Upgrades in [Jenkins monitoring plugin](https://plugins.jenkins.io/monitoring/) to test with Java 21 (thanks to _Basil_, _MarkEWaite_, _Kohsuke_ (PR [#12](https://github.com/jenkinsci/monitoring-plugin/pull/12)).
+ * fix [#32](https://github.com/javamelody/jira-confluence-javamelody/issues/32) in [JIRA/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), duplicate Monitoring menu entries in Confluence 8.5 but none pointing to javamelody
  * fix [#6](https://github.com/javamelody/sonar-javamelody/issues/6) in [Sonar monitoring plugin](https://github.com/javamelody/javamelody/wiki/UserGuide#sonar-plugin), compatibility with Sonarqube 10.2 and later.
 
 ### 2.0.1 ###

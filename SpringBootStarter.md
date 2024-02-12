@@ -20,7 +20,7 @@ or in a Sprint Boot 2 app:
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-spring-boot-starter</artifactId>
-	<version>1.95.0</version>
+	<version>1.98.0</version>
 </dependency>
 ```
 

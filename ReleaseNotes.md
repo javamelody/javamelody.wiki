@@ -2,6 +2,10 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ *
+
+### 2.1.0 ###
+
  * fix dependency on activation-api must not have scope compile ([2c9dfaa](../commit/2c9dfaa))
  * fix [#1180](../issues/1180) Infinispan 2nd level cache on JBoss/WildFly leads to OutOfMemoryError in MBeans view ([6a7838f](../commit/6a7838f))
  * improve some cases of http sessions management using HttpSessionIdListener#sessionIdChanged  ([149a62d](../commit/149a62d))

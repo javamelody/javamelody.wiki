@@ -2,7 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- *
+ * Fix javamelody exception in Spring Boot reactive webapp and start without javamelody ([PR 1206](../pull/1206), thanks to _Craig Andrews_)
 
 ### 2.1.0 ###
 

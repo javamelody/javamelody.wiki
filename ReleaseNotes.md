@@ -2,7 +2,12 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ * fix [#1214](../issues/1214) PostgreSQL pg_database request fails due to missing column since PostgreSQL 15 ([54d2178](../commit/54d2178) thanks to _Stefan Penndorf_).
  * Fix javamelody exception in Spring Boot reactive webapp and start without javamelody ([PR 1206](../pull/1206), thanks to _Craig Andrews_)
+
+### Next release (1.x) ###
+
+ * fix [#1214](../issues/1214) PostgreSQL pg_database request fails due to missing column since PostgreSQL 15 (PR [#1215](../pull/1215) thanks to _Stefan Penndorf_).
 
 ### 2.1.0 ###
 

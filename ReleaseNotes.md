@@ -8,6 +8,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (1.x) ###
 
  * fix [#1214](../issues/1214) PostgreSQL pg_database request fails due to missing column since PostgreSQL 15 (PR [#1215](../pull/1215) thanks to _Stefan Penndorf_).
+ * In the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), upgrade dependencies including winstone/jetty.
 
 ### 2.1.0 ###
 

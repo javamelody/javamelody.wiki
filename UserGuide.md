@@ -38,7 +38,7 @@
 
 ## Introduction ##
 
-The goal of JavaMelody is to monitor Java or Java EE application servers in QA and production environments.
+The goal of JavaMelody is to monitor Java or Java EE or Jakarta EE application servers in QA and production environments.
 
 It is not a tool to simulate requests from users, it is a tool to measure and calculate statistics on real operation of an application depending on the usage of the application by users. JavaMelody is mainly based on statistics of requests and on evolution charts.
 
@@ -52,9 +52,8 @@ It allows to improve applications in QA and production and helps to:
 Information
   * License: [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0) since v1.50, LGPL before v1.50
   * URL: https://github.com/javamelody/javamelody/wiki
-  * Java version required for execution: 1.7 or later since javamelody v1.87 (JDK or JRE or JRockit from Oracle or OpenJDK or J9 from IBM). Or Java 1.6 before javamelody v1.87.
-  * Server version required for execution: servlet api 2.4 at least (or JavaEE 1.4),
-like Tomcat 5.5 or +, GlassFish v2+, JBoss 4+, Jetty 6+, WebLogic 9+
+  * Java version required for execution: Java 11 or later for javamelody v2.x. Java 1.7 or later for javamelody v1.x.
+  * Server version required for execution: jakarta.servlet api or Jakarta EE for javamelody v2.x, such as Tomcat 10+ and Jetty 11+. javax.servlet api or JavaEE for javamelody 1.x, such as Tomcat 5.5 to Tomcat 9, Jetty 6 to Jetty 10, GlassFish v2+, JBoss 4+, WebLogic 9+
   * Required dependency: [JRobin v1.5.9](https://repo1.maven.org/maven2/org/jrobin/jrobin/1.5.9/jrobin-1.5.9.jar) (LGPL) for evolution charts
   * Optional dependencies: [iText v2.1.7](https://repo1.maven.org/maven2/com/lowagie/itext/2.1.7/itext-2.1.7.jar) ([MPL or LGPL](https://repo1.maven.org/maven2/com/lowagie/itext/2.1.7/itext-2.1.7.pom)) for reports in pdf format in addition to html.
   * Languages: English, French, German, Portuguese and Chinese

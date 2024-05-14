@@ -5,6 +5,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * fix [#1214](../issues/1214) PostgreSQL pg_database request fails due to missing column since PostgreSQL 15 ([54d2178](../commit/54d2178) thanks to _Stefan Penndorf_).
  * fix javamelody exception in Spring Boot reactive webapp and start without javamelody ([PR 1206](../pull/1206), thanks to _Craig Andrews_)
  * Java 11 minimum is now required for versions 2.x using the jakarta.servlet api ([c2c4f22](../commit/c2c4f22), [972dd28](../commit/972dd28)). Java 7 is still the minimum required for versions 1.x using the javax.servlet api.
+ * Drop support of the very old log4j v1 and keep support of log4j v2 ([a4f5888](../commit/a4f5888))
  * Drop support of the very old commons-dbcp properties and keep support of commons-dbcp2 ([375005d](../commit/375005d))
 
 ### Next release (1.x) ###

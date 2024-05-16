@@ -7,7 +7,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * Java 11 minimum is now required for versions 2.x using the jakarta.servlet api ([c2c4f22](../commit/c2c4f22), [972dd28](../commit/972dd28)). Java 7 is still the minimum required for versions 1.x using the javax.servlet api.
  * Drop support of the very old log4j v1 and keep support of log4j v2 ([a4f5888](../commit/a4f5888))
  * Drop support of the very old commons-dbcp properties and keep support of commons-dbcp2 ([375005d](../commit/375005d))
- * Update Chinese (continental) translations ([d2f72d4](../commit/d2f72d4), thanks to an unnamed user)
+ * Updated Chinese (continental) translations ([d2f72d4](../commit/d2f72d4), thanks to an unnamed user)
+ * To contribute in your own language, join the translation project at https://poeditor.com/join/project/QIaCp4bThS.
 
 ### Next release (1.x) ###
 

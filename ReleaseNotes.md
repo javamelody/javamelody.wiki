@@ -15,6 +15,9 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  * fix [#1214](../issues/1214) PostgreSQL pg_database request fails due to missing column since PostgreSQL 15 (PR [#1215](../pull/1215) thanks to _Stefan Penndorf_).
  * In the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), upgrade dependencies including winstone/jetty.
+ * Updated Chinese (continental) translations ([9ecde16](../commit/9ecde16), thanks to an unnamed user)
+ * To contribute in your own language, join the translation project at https://poeditor.com/join/project/QIaCp4bThS.
+ * In the detail of sql requests, add explain plan for Postgresql 16 or later ([#727](../issues/727) with help from _Stefan Penndorf_)
 
 ### 2.1.0 ###
 

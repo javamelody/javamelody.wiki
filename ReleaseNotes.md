@@ -9,6 +9,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * Drop support of the very old commons-dbcp properties and keep support of commons-dbcp2 ([375005d](../commit/375005d))
  * Updated Chinese (continental) translations ([d2f72d4](../commit/d2f72d4), thanks to an unnamed user)
  * To contribute in your own language, join the translation project at https://poeditor.com/join/project/QIaCp4bThS.
+ * In the detail of sql requests, add explain plan for Postgresql 16 or later ([#727](../issues/727) with help from _Stefan Penndorf_)
 
 ### Next release (1.x) ###
 

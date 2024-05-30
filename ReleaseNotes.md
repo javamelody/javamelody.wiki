@@ -2,6 +2,14 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ *
+
+### Next release (1.x) ###
+
+ *
+
+### 2.2.0 ###
+
  * fix [#1214](../issues/1214) PostgreSQL pg_database request fails due to missing column since PostgreSQL 15 ([54d2178](../commit/54d2178) thanks to _Stefan Penndorf_).
  * fix javamelody exception in Spring Boot reactive webapp and start without javamelody ([PR 1206](../pull/1206), thanks to _Craig Andrews_)
  * Java 11 minimum is now required for versions 2.x using the jakarta.servlet api ([c2c4f22](../commit/c2c4f22), [972dd28](../commit/972dd28)). Java 7 is still the minimum required for versions 1.x using the javax.servlet api.
@@ -11,7 +19,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * To contribute in your own language, join the translation project at https://poeditor.com/join/project/QIaCp4bThS.
  * In the detail of sql requests, add explain plan for Postgresql 16 or later ([#727](../issues/727) with help from _Stefan Penndorf_)
 
-### Next release (1.x) ###
+### 1.99.0 ###
 
  * fix [#1214](../issues/1214) PostgreSQL pg_database request fails due to missing column since PostgreSQL 15 (PR [#1215](../pull/1215) thanks to _Stefan Penndorf_).
  * In the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), upgrade dependencies including winstone/jetty.

@@ -10,7 +10,7 @@ To integrate JavaMelody in a Spring Boot 3 app, simply add the following depende
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-spring-boot-starter</artifactId>
-	<version>2.1.0</version>
+	<version>2.2.0</version>
 </dependency>
 ```
 
@@ -20,7 +20,7 @@ or in a Sprint Boot 2 app:
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-spring-boot-starter</artifactId>
-	<version>1.98.0</version>
+	<version>1.99.0</version>
 </dependency>
 ```
 

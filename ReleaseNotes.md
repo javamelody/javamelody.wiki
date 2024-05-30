@@ -18,7 +18,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * Updated Chinese (continental) translations ([d2f72d4](../commit/d2f72d4), thanks to an unnamed user)
  * To contribute in your own language, join the translation project at https://poeditor.com/join/project/QIaCp4bThS.
  * In the detail of sql requests, add explain plan for Postgresql 16 or later ([#727](../issues/727) with help from _Stefan Penndorf_)
- * Update [javamelody offline viewer](UserGuideAdvanced#offline-viewer) with javamelody-core 2.2.0 and Tomcat embedded 10.1.23. [javamelody-offline-viewer 2.2.0](../releases/download/javamelody-core-2.2.0/javamelody-offline-viewer.jar) is available for download.
+ * Update the [offline viewer](UserGuideAdvanced#offline-viewer) with javamelody-core 2.2.0 and Tomcat embedded 10.1.23. [javamelody-offline-viewer 2.2.0](../releases/download/javamelody-core-2.2.0/javamelody-offline-viewer.jar) is available for download.
 
 ### 1.99.0 ###
 

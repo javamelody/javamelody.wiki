@@ -770,7 +770,7 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
 	<dependency>
 		<groupId>com.amazonaws</groupId>
 		<artifactId>aws-java-sdk-cloudwatch</artifactId>
-		<version>1.11.136</version>
+		<version>1.12.714</version>
 	</dependency>
 ```
 Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) and install it with the Advanced tab of the Plugin manager in Jenkins to add the AWS CloudWatch dependencies.

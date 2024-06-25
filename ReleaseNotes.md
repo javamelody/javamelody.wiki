@@ -6,7 +6,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (1.x) ###
 
- * fix [#3](https://github.com/javamelody/sonar-javamelody/issues/3) in the [Sonar monitoring plugin](https://github.com/javamelody/javamelody/wiki/UserGuide#sonar-plugin), the javamelody plugin is downloaded uselessly when running a sonar analysis. This is fixed when using Sonarqube 10.4 or later.
+ * fix [#3](https://github.com/javamelody/sonar-javamelody/issues/3) in the [javamelody plugin for Sonar](https://github.com/javamelody/javamelody/wiki/UserGuide#sonar-plugin), the javamelody plugin is downloaded uselessly when running a sonar analysis. This is fixed when using Sonarqube 10.4 or later.
 
 ### 2.2.0 ###
 

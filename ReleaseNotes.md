@@ -2,10 +2,11 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- *
+ * fix [#1227](../issues/1227) display of virtual thread name and stack trace in the current requests (Java 21)
 
 ### Next release (1.x) ###
 
+ * fix [#1227](../issues/1227) display of virtual thread name and stack trace in the current requests (Java 21)
  * fix [#1152](../issues/1152) in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), bad count of hits in the aggregation from two monitored apps.
  * fix in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) again, actions (run garbage collector, invalidate http sessions, ...) in the aggregation from two monitored apps throws exception. ([99e3030](../commit/99e3030))
  * fix [#3](https://github.com/javamelody/sonar-javamelody/issues/3) in the [javamelody plugin for Sonar](https://github.com/javamelody/javamelody/wiki/UserGuide#sonar-plugin), the javamelody plugin is downloaded uselessly when running a sonar analysis. This is fixed when using Sonarqube 10.5 or later.

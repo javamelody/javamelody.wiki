@@ -3,6 +3,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (2.x) ###
 
  * fix [#1227](../issues/1227) display of virtual thread name and stack trace in the current requests (Java 21)
+ * compatibility of the [Alfresco plugin](AlfrescoPlugin) with Alfresco 23 or later ([0305b9f](https://github.com/javamelody/alfresco-javamelody/commit/0305b9f)). Before Alfresco 23, use the Alfresco plugin 1.x.
 
 ### Next release (1.x) ###
 

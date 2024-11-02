@@ -2,8 +2,9 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * fix [#1227](../issues/1227) display of virtual thread name and stack trace in the current requests (Java 21)
+ * upgrade the [Jenkins monitoring plugin](https://plugins.jenkins.io/monitoring) to Jenkins 2.479.1 (jakarta.servlet) and to javamelody-core 2.X ([48ce0ba](https://github.com/jenkinsci/monitoring-plugin/commit/48ce0ba)). Before Jenkins 2.479.1, use the Jenkins monitoring plugin 1.x.
  * compatibility of the [Alfresco plugin](AlfrescoPlugin) with Alfresco 23 or later ([0305b9f](https://github.com/javamelody/alfresco-javamelody/commit/0305b9f)). Before Alfresco 23, use the Alfresco plugin 1.x.
+ * fix [#1227](../issues/1227) display of virtual thread name and stack trace in the current requests (Java 21)
 
 ### Next release (1.x) ###
 

@@ -2,7 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * Remove the kill threads buttons because killing threads is impossible since Java 20 [JENKINS-73980](https://issues.jenkins.io/browse/JENKINS-73980)
+ * Remove the kill threads buttons in Java 20 or later because killing threads is impossible since Java 20 [JENKINS-73980](https://issues.jenkins.io/browse/JENKINS-73980)
 
 ### 2.3.0 ###
 

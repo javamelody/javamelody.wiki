@@ -37,8 +37,8 @@ If you have never used PayPal before, then the site will ask you about your cred
 | **2024**| |
 |:-----------|:----------|
 | Luca Zenatti | €10 EUR |
-| **2023**| |
 | Mete Caybasi | €10 EUR |
+| **2023**| |
 | Josua Cornelius | €10 EUR |
 | Daniele Baggio | €10 EUR |
 | Vinu Elanjickal | $25 USD |

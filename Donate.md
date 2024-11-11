@@ -34,6 +34,9 @@ If you have never used PayPal before, then the site will ask you about your cred
 
 ### Donators ###
 
+| **2024**| |
+|:-----------|:----------|
+| Luca Zenatti | €10 EUR |
 | **2023**| |
 |:-----------|:----------|
 | Mete Caybasi | €10 EUR |

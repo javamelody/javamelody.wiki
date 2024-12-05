@@ -9,6 +9,18 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (1.x) ###
 
  * fix [#1237](../issues/1237) in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) 1.99.1, when monitoring the current requests of an application using javamelody-core before 1.99.1
+ * in [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin) :
+   * use Atlassian platform 7 annotations instead of custom access checks for system admin
+   * fix compatibility with Jira 10
+   * since this release, the plugin now requires the following minimum versions :
+     * Jira 10
+     * Confluence 9
+     * Bamboo 10
+     * Bitbucket 9
+     * Crowd 6
+     * for previous versions, use the monitoring plugin 1.99.1
+   * to better aggregate http requests in the statistics in those versions, update the default `javamelody.http-transform-pattern` parameter which is now `-\d+|/\d+ |/\d+/|(?&lt;=/s/).+|(?&lt;=/attachment/).+|(?&lt;=/component/).+|(?&lt;=/attachments/).+|(?&lt;=/label/).+|(?&lt;=/x/).+|(?&lt;=/test/).+|(?&lt;=/artifact/).+` using lookbehind in regular expression
+   * In Bitbucket, authentication for system admin is now required to open the monitoring page (without configuring the `javamelody.authorized-users` parameter), like in Jira/Confluence/Bamboo
 
 ### 2.3.0 ###
 

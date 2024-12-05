@@ -2,7 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * fix [#1237](../issues/1237) in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) 2.3.0, when monitoring the current requests of an application using javamelody-core before 2.3.0
+ * fix [#1237](../issues/1237) NPE in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) 2.3.0, when monitoring the current requests of an application using javamelody-core before 2.3.0
  * Remove the kill threads buttons in Java 20 or later because killing threads is impossible since Java 20 ([JENKINS-73980](https://issues.jenkins.io/browse/JENKINS-73980))
  * in the [Jenkins plugin](https://plugins.jenkins.io/monitoring), fix [JENKINS-73868](https://issues.jenkins.io/browse/JENKINS-73868) links in the monitoring node page
 

@@ -10,7 +10,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  * fix [#1237](../issues/1237) in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) 1.99.1, when monitoring the current requests of an application using javamelody-core before 1.99.1
  * in [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin) :
-   * use Atlassian platform 7 annotations instead of custom access checks for system admin. Those annotations are great to check the user's role in a plugin.
+   * use Atlassian platform 7 annotations instead of custom access checks for system admin. These common annotations are great to check the user's role in a plugin.
    * fix compatibility with Jira 10
    * since this release, the plugin now requires the following minimum versions :
      * Jira 10

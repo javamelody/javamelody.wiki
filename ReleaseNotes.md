@@ -19,8 +19,9 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
      * Bitbucket 9
      * Crowd 6
      * for previous versions, use the monitoring plugin 1.99.1
-   * to better aggregate http requests in the statistics in those versions, the default `javamelody.http-transform-pattern` parameter is changed to `-\d+|/\d+ |/\d+/|(?&lt;=/s/).+|(?&lt;=/attachment/).+|(?&lt;=/component/).+|(?&lt;=/attachments/).+|(?&lt;=/label/).+|(?&lt;=/x/).+|(?&lt;=/test/).+|(?&lt;=/artifact/).+` using lookbehind in regular expression
+   * to better aggregate http requests in the statistics for those Jira/Confluence/Bamboo versions, the default `javamelody.http-transform-pattern` parameter is changed to `-\d+|/\d+ |/\d+/|(?&lt;=/s/).+|(?&lt;=/attachment/).+|(?&lt;=/component/).+|(?&lt;=/attachments/).+|(?&lt;=/label/).+|(?&lt;=/x/).+|(?&lt;=/test/).+|(?&lt;=/artifact/).+` using lookbehind in regular expression
    * In Bitbucket, authentication for system admin is now required to open the monitoring page (without configuring the `javamelody.authorized-users` parameter), like in Jira/Confluence/Bamboo
+   * done by [42d7861](https://github.com/javamelody/jira-confluence-javamelody/commit/42d786165f31ec87e1de76e2dbfafc280bd6951c)
 
 ### 2.3.0 ###
 

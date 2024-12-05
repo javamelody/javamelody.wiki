@@ -23,7 +23,7 @@ That's it in general.
 
 Note: The jdbc connections and the SQL requests are monitored in Jira, Confluence and Bamboo if a jdbc datasource from jndi is used, instead of the default direct jdbc connection.
 
-To configure Confluence with a datasource, see [this](http://confluence.atlassian.com/display/DOC/Database+Configuration) or [this](http://confluence.atlassian.com/display/DOC/Configuring+a+PostgreSQL+Datasource+in+Apache+Tomcat). (Beware: If you're using Confluence 5.8 or later, use maxTotal instead of maxActive.)
+To configure Confluence with a datasource, see [this](http://confluence.atlassian.com/display/DOC/Database+Configuration) or [this](http://confluence.atlassian.com/display/DOC/Configuring+a+PostgreSQL+Datasource+in+Apache+Tomcat). (Beware: When using Confluence 5.8 or later, use maxTotal instead of maxActive.)
 
 To configure Bamboo with a datasource, see [this](http://confluence.atlassian.com/display/BAMBOO/Connecting+Bamboo+to+an+external+database).
 Alternatively for Bamboo, it is possible to replace the default hsqldb driver by the following in `bamboo-home/bamboo.cfg.xml`:

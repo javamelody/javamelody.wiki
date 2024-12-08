@@ -10,19 +10,19 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  * fix [#1237](../issues/1237) in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) 1.99.1, when monitoring the current requests of an application using javamelody-core before 1.99.1
  * in [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin) :
-   * use Atlassian platform 7 annotations instead of custom access checks to monitoring page for system admin. These common annotations are great to check the user's role in a plugin.
-   * fix compatibility with Jira 10
-   * since this release, the plugin now requires the following minimum versions :
-     * Jira 10
-     * Confluence 9
-     * Bamboo 10
-     * Bitbucket 9
-     * Crowd 6
-     * for previous versions, use the monitoring plugin 1.99.1
-  * to install the plugin in Confluence, the file of the plugin should be copied to the `atlassian-confluence-x.x.x/confluence/WEB-INF/lib` directory like P1 plugins, because the upload button has been [removed](https://community.developer.atlassian.com/t/changes-to-the-installation-of-dc-apps/77429) from the plugin manager (UPM)
-  * to better aggregate http requests in the statistics for those Jira/Confluence/Bamboo versions, the default `javamelody.http-transform-pattern` parameter is changed to `-\d+|/\d+ |/\d+/|(?<=/s/).+|(?<=/attachment/).+|(?<=/component/).+|(?<=/attachments/).+|(?<=/label/).+|(?<=/x/).+|(?<=/test/).+|(?<=/artifact/).+` using lookbehind in regular expression
-   * In Bitbucket, authentication for system admin is now required to open the monitoring page (without configuring the `javamelody.authorized-users` parameter), like in Jira/Confluence/Bamboo
-   * done by [42d7861](https://github.com/javamelody/jira-confluence-javamelody/commit/42d786165f31ec87e1de76e2dbfafc280bd6951c)
+    * use Atlassian platform 7 annotations instead of custom access checks to monitoring page for system admin. These common annotations are great to check the user's role in a plugin.
+    * fix compatibility with Jira 10
+    * since this release, the plugin now requires the following minimum versions :
+      * Jira 10
+      * Confluence 9
+      * Bamboo 10
+      * Bitbucket 9
+      * Crowd 6
+      * for previous versions, use the monitoring plugin 1.99.1
+    * to install the plugin in Confluence, the file of the plugin should be copied to the `atlassian-confluence-x.x.x/confluence/WEB-INF/lib` directory like P1 plugins, because the upload button has been [removed](https://community.developer.atlassian.com/t/changes-to-the-installation-of-dc-apps/77429) from the plugin manager (UPM)
+    * to better aggregate http requests in the statistics for those Jira/Confluence/Bamboo versions, the default `javamelody.http-transform-pattern` parameter is changed to `-\d+|/\d+ |/\d+/|(?<=/s/).+|(?<=/attachment/).+|(?<=/component/).+|(?<=/attachments/).+|(?<=/label/).+|(?<=/x/).+|(?<=/test/).+|(?<=/artifact/).+` using lookbehind in regular expression
+     * In Bitbucket, authentication for system admin is now required to open the monitoring page (without configuring the `javamelody.authorized-users` parameter), like in Jira/Confluence/Bamboo
+     * done by [42d7861](https://github.com/javamelody/jira-confluence-javamelody/commit/42d786165f31ec87e1de76e2dbfafc280bd6951c)
 
 ### 2.3.0 ###
 

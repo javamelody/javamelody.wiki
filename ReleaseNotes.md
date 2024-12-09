@@ -2,6 +2,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ *
+
 ### 2.4.0 ###
 
  * fix [#1237](../issues/1237) NPE in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) 2.3.0, when monitoring the current requests of an application using javamelody-core before 2.3.0

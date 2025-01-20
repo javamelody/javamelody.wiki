@@ -2,7 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- *
+ * fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([77a79bf](../commit/77a79bf))
 
 ### 2.4.0 ###
 

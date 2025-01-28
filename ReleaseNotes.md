@@ -4,6 +4,10 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  * fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([77a79bf](../commit/77a79bf))
 
+### Next release (1.x) ###
+
+ * fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([5818977](../commit/5818977))
+
 ### 2.4.0 ###
 
  * Fix [#1237](../issues/1237) NPE in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) 2.3.0, when monitoring the current requests of an application using javamelody-core before 2.3.0

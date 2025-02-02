@@ -773,7 +773,7 @@ Metrics are displayed in the charts of the monitoring reports, based on RRD file
 		<version>1.12.714</version>
 	</dependency>
 ```
-Or if Jenkins, download this [aws-cloudwatch-library plugin](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) and install it with the Advanced tab of the Plugin manager in Jenkins to add the AWS CloudWatch dependencies.
+Or if Jenkins, install the [Amazon Web Services SDK :: CloudWatch plugin (aws-java-sdk-cloudwatch)](https://plugins.jenkins.io/aws-java-sdk-cloudwatch/).
 
 Or if JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco, download this [aws-cloudwatch-library.hpi](https://github.com/javamelody/aws-cloudwatch-library/releases/download/1.11.136/aws-cloudwatch-library.hpi) file then open it using a zip manager and copy the WEB-INF/lib/*.jar files to the webapp's WEB-INF/lib directory, excluding jar files which are already present in the webapp (for example, the atlassian-jira/WEB-INF/lib directory already contains more recent versions of httpcore and of joda-time jar files).
 

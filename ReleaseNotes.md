@@ -4,12 +4,13 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### 2.5.0 ###
 
- * fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([77a79bf](../commit/77a79bf))
+ * Fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([77a79bf](../commit/77a79bf))
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), when using AWS CloudWatch and the `cloudwatch-namespace` javamelody parameter, replaced the aws-cloudwatch-library plugin by the aws-java-sdk-cloudwatch plugin and so the AWS SDK is upgraded ([JENKINS-75117](https://issues.jenkins.io/browse/JENKINS-75117) thanks to _Basil Crow_).
 
-### Next release (1.x) ###
+### 1.99.3 ###
 
- * fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([5818977](../commit/5818977))
+ * Fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([5818977](../commit/5818977))
+ * Fix [#1244](../issues/1244) Compatibile again with Java 8.
 
 ### 2.4.0 ###
 

@@ -2,6 +2,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ * Fix warnings about not eligible for getting processed by all BeanPostProcessors when starting ([a5f5f6b](../commit/a5f5f6b))
+
 ### 2.5.0 ###
 
  * Fix IllegalStateException when displaying a report which sometimes contains a current http request not current anymore ([77a79bf](../commit/77a79bf))

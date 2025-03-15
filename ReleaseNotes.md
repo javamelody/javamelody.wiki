@@ -2,9 +2,13 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ *
+
+### javamelody-spring-boot-starter 2.5.1 ###
+
  * Fix warnings about not eligible for getting processed by all BeanPostProcessors when starting ([a5f5f6b](../commit/a5f5f6b))
- * Fix [#1249](../issues/1249) When using the [javamelody-spring-boot-starter](SpringBootStarter) and OpenFeignClient, monitor methods annotated with @GetMapping, @PostMapping and others like with @RequestMapping (thanks to _[Kévin Buntrock](https://github.com/kbuntrock)_)
- * Fix [#1250](../issues/1250) When using the [javamelody-spring-boot-starter](SpringBootStarter), monitor beans annotated with an annotation inheriting @Service like with @Service (thanks to _[Kévin Buntrock](https://github.com/kbuntrock)_ again)
+ * Fix [#1249](../issues/1249) When using OpenFeignClient, monitor methods annotated with @GetMapping, @PostMapping and others like with @RequestMapping (thanks to _[Kévin Buntrock](https://github.com/kbuntrock)_)
+ * Fix [#1250](../issues/1250) Monitor beans annotated with an annotation inheriting @Service like with @Service (thanks to _[Kévin Buntrock](https://github.com/kbuntrock)_ again)
 
 ### 2.5.0 ###
 

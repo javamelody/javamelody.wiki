@@ -1,8 +1,8 @@
 Releases are available [in github releases](../releases) or [in Maven Central](https://search.maven.org/search?q=g:net.bull.javamelody).
 
-### Next release (2.x) ###
+### Next release (1.x) ###
 
- *
+ * In [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), add access to the monitoring page at /plugins/servlet/monitoring for Bitbucket ([dac53bd](https://github.com/javamelody/jira-confluence-javamelody/commit/dac53bd))
 
 ### javamelody-spring-boot-starter 2.5.1 ###
 

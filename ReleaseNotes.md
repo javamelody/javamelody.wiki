@@ -1,5 +1,9 @@
 Releases are available [in github releases](../releases) or [in Maven Central](https://search.maven.org/search?q=g:net.bull.javamelody).
 
+### Next release (2.x) ###
+
+ * Fix [#1259](../issues/1259) Compatibility with Tomcat 11 in strict servlet compliance mode.
+
 ### Next release (1.x) ###
 
  * In [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), add access to the monitoring page at /plugins/servlet/monitoring for Bitbucket ([dac53bd](https://github.com/javamelody/jira-confluence-javamelody/commit/dac53bd))

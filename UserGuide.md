@@ -346,7 +346,7 @@ If a DataSource, which JNDI name is like "jdbc/MyDataSource", is configured in t
 without requiring any parameters (tested on Tomcat 5.5, 6 and 7, glassfish 3, jboss 5, weblogic 11g, jetty 6). Note that if JndiObjectFactoryBean is used for the DataSource in Spring, then SessionListener should be before ContextLoaderListener in the web.xml file or [monitoring-spring.xml](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring.xml) should be used as said below.
 
 Otherwise, if a jdbc driver is used directly without DataSource, "net.bull.javamelody.JdbcDriver" should be defined
-as class of driver and the jdbc property "driver" should be added with the class of the real driver for value or _since 1.66_, the real driver could be added in the jdbc URL.
+as class of driver and the jdbc property "driver" should be added with the class of the real driver for value or the real driver could be added in the jdbc URL.
 For example, if you use a hibernate.cfg.xml file and mysql (without hibernate.connection.datasource):
 
 ```xml
@@ -356,7 +356,7 @@ For example, if you use a hibernate.cfg.xml file and mysql (without hibernate.co
 <property name="hibernate.connection.username">myuser</property>
 <property name="hibernate.connection.password">mypassword</property>
 ```
-or (_since 1.66_)
+or
 ```xml
 <property name="hibernate.connection.driver_class">net.bull.javamelody.JdbcDriver</property>
 <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/myschema?driver=com.mysql.jdbc.Driver</property>
@@ -459,7 +459,7 @@ In this file, it is possible to use `*` for all ejb or to list names of ejb whic
 If you have several ejb-jar.xml files, configure the interceptor in each of them accordingly.
 Or without modifying the ejb-jar.xml file, it is possible to add the annotation @javax.interceptor.Interceptors in java sources of ejb implementations.
 
-(_Since 1.66_), if you use CDI with annotations such as `@RequestScoped`, `@SessionScoped` or `@ApplicationScoped` or EJB 3.1 (Java EE 6), you can also monitor the execution of methods by only adding the annotation `@net.bull.javamelody.Monitored` on the classes or on the methods to monitor (no need of ejb-jar.xml in this case).
+If you use CDI with annotations such as `@RequestScoped`, `@SessionScoped` or `@ApplicationScoped` or EJB 3.1 (Java EE 6), you can also monitor the execution of methods by only adding the annotation `@net.bull.javamelody.Monitored` on the classes or on the methods to monitor (no need of ejb-jar.xml in this case).
 
 ### 9. Business facades (if Spring) ###
 
@@ -581,7 +581,7 @@ of Spring AOP advises to use JDK dynamic proxies and not CGLIB, which should pos
 
 Sometimes proxies can't work is some circumstances, for example if you don't use interfaces.
 In this case, it is possible to use Spring's Cglib with the following context file:
-`net/bull/javamelody/monitoring-spring-aop.xml`, [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aop.xml) in the provided jar _since 1.82_, or AspectJ with this context file: `net/bull/javamelody/monitoring-spring-aspectj.xml`, also [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
+`net/bull/javamelody/monitoring-spring-aop.xml`, [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aop.xml) in the provided jar or AspectJ with this context file: `net/bull/javamelody/monitoring-spring-aspectj.xml`, also [included](../blob/master/javamelody-core/src/main/resources/net/bull/javamelody/monitoring-spring-aspectj.xml) in the provided jar, instead of
 `net/bull/javamelody/monitoring-spring.xml`.
 
 You can then use the @MonitoredWithSpring annotation as said above,
@@ -606,7 +606,7 @@ or you can use other pointcuts like the following with a common interface (or su
 </beans>
 ```
 
-_Since 1.66_, [RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) initialized as Spring bean, for example `<bean id="restTemplate" class="org.springframework.web.client.RestTemplate" />` and _since 1.68_ Spring beans having an annotation [@Controller](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Controller.html), [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html), [@Service](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Service.html) are automatically monitored by simply adding `net/bull/javamelody/monitoring-spring.xml` in the Spring context. _Since 1.70_, methods annotated by [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html), [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html) are monitored by adding `net/bull/javamelody/monitoring-spring-scheduled.xml` in the Spring context.
+[RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) initialized as Spring bean, for example `<bean id="restTemplate" class="org.springframework.web.client.RestTemplate" />` and Spring beans having an annotation [@Controller](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Controller.html), [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html), [@Service](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Service.html) are automatically monitored by simply adding `net/bull/javamelody/monitoring-spring.xml` in the Spring context. _Since 1.70_, methods annotated by [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html), [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html) are monitored by adding `net/bull/javamelody/monitoring-spring-scheduled.xml` in the Spring context.
 
 ### 10. Business facades (if Guice) ###
 
@@ -947,7 +947,7 @@ and replace `<your_webapp>` with the name of your webapp and replace
 
 ### 18. Real User Monitoring ###
 
-The [Real User Monitoring (RUM)](https://en.wikipedia.org/wiki/Real_user_monitoring) allows to measure the experience from the end user perspective, by monitoring times in the browser for each html page until it is displayed and ready to be used (_since v1.66_).
+The [Real User Monitoring (RUM)](https://en.wikipedia.org/wiki/Real_user_monitoring) allows to measure the experience from the end user perspective, by monitoring times in the browser for each html page until it is displayed and ready to be used.
 
 It works by injecting on the fly a [Boomerang](http://akamai.github.io/boomerang/) javascript at the end of html pages, just before the `</body>` end tag, which sends data back to the monitoring in your server. Then in the detailed monitoring report of http requests for html pages, times and percentages are displayed for Network, Server execution, DOM processing and Page rendering, to compare which ones contribute to a good or bad end user experience. The Real User Monitoring does not add a noticeable overhead on the server, but the javascript adds a simple http(s) call for each html page, which may add a small overhead on the client browser.
 

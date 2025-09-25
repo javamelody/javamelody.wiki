@@ -721,7 +721,7 @@ Then the url "monitoring?resource=monitoring.css" will return the content of you
 
 This configuration is for a monitored webapp. For the optional collector server, see [issue 414](../issues/414) instead.
 
-_j 1.74_, an alternative is to add the `/net/bull/javamelody/resource/themedMonitoring.css` or `/net/bull/javamelody/resource/themedMonitoring.js` files as resources in your application to override or add values in the css and js of the monitoring reports. This is the case in the [javamelody dark theme](https://github.com/javamelody/javamelody-dark-theme) which is ready to use as a Maven dependency.
+An alternative is to add the `/net/bull/javamelody/resource/themedMonitoring.css` or `/net/bull/javamelody/resource/themedMonitoring.js` files as resources in your application to override or add values in the css and js of the monitoring reports. This is the case in the [javamelody dark theme](https://github.com/javamelody/javamelody-dark-theme) which is ready to use as a Maven dependency.
 
 ## Using a servlet to display the monitoring reports ##
 
@@ -744,13 +744,13 @@ You can change the url-pattern above to anything you want, provided that you use
 
 ## Sending metrics to Graphite ##
 
-Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra, _since 1.68_, you can also publish the same metrics to [Graphite](https://graphiteapp.org/), if you have a Graphite server installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Graphite will allow custom visualizations in itself or in [Grafana](http://grafana.org/). The names of metrics in Graphite are like `javamelody.appContext.hostName.metricName`, so you will be able to aggregate a metric using wildcards, for example for one application deployed to several hosts: `&target=sum(javamelody.appContext.*.metricName)`.
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra, you can also publish the same metrics to [Graphite](https://graphiteapp.org/), if you have a Graphite server installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Graphite will allow custom visualizations in itself or in [Grafana](http://grafana.org/). The names of metrics in Graphite are like `javamelody.appContext.hostName.metricName`, so you will be able to aggregate a metric using wildcards, for example for one application deployed to several hosts: `&target=sum(javamelody.appContext.*.metricName)`.
 
 To enable sending the metrics, add a parameter `graphite-address` with hostname:port of the Graphite server, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.graphite-address=11.22.33.44:2003`.
 
 ## Sending metrics to InfluxDB ##
 
-Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.69_, you can also publish the same metrics to [InfluxDB](https://www.influxdata.com/time-series-platform/), if you have an InfluxDB server installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and InfluxDB will allow custom visualizations in [Chronograf](https://www.influxdata.com/time-series-platform/chronograf/) or in [Grafana](http://docs.grafana.org/features/datasources/influxdb/). The names of metrics in InfluxDB are like `javamelody.metricName`. Metrics also include `application` and `hostname` as tags, so you will be able to filter metrics based on those tags, for example for one application deployed to several hosts.
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), you can also publish the same metrics to [InfluxDB](https://www.influxdata.com/time-series-platform/), if you have an InfluxDB server installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter) and InfluxDB will allow custom visualizations in [Chronograf](https://www.influxdata.com/time-series-platform/chronograf/) or in [Grafana](http://docs.grafana.org/features/datasources/influxdb/). The names of metrics in InfluxDB are like `javamelody.metricName`. Metrics also include `application` and `hostname` as tags, so you will be able to filter metrics based on those tags, for example for one application deployed to several hosts.
 
 To enable sending the metrics, add a parameter `influxdb-url` with the url and `db` parameter of the InfluxDB server and of the target database in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters).
 
@@ -792,7 +792,7 @@ Or if JIRA/Confluence/Bamboo/Bitbucket/Liferay/Sonar/Alfresco, download this [aw
 
 ## Sending metrics to Datadog ##
 
-Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.71_, you can also publish the same metrics to [Datadog](https://www.datadoghq.com/). Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Datadog dashboards will allow custom visualizations. The names of metrics in Datadog are like `javamelody.metricName`. Metrics also include `host` and `application` as tags.
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), you can also publish the same metrics to [Datadog](https://www.datadoghq.com/). Metrics will be sent once per minute (default value of the resolution-seconds parameter) and Datadog dashboards will allow custom visualizations. The names of metrics in Datadog are like `javamelody.metricName`. Metrics also include `host` and `application` as tags.
 
 To enable sending the metrics, add a parameter `datadog-api-key` with your api key in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.datadog-api-key=9775a026f1ca7d1c6c5af9d94d9595a4`.
 
@@ -800,7 +800,7 @@ By default, the metrics will be sent to `api.datadoghq.com`. _Since 1.87_, if yo
 
 ## Sending metrics to StatsD ##
 
-Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), _since 1.70_, you can also publish the same metrics to [StatsD](https://github.com/etsy/statsd), if you have a StatsD daemon installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter). The names of metrics are like `javamelody.appContext.hostName.metricName`, so you will be able to filter metrics, for example for one application deployed to several hosts.
+Metrics are displayed in the charts of the monitoring reports, based on RRD files. As an extra like for [Graphite](UserGuideAdvanced#sending-metrics-to-graphite), you can also publish the same metrics to [StatsD](https://github.com/etsy/statsd), if you have a StatsD daemon installed. Metrics will be sent once per minute (default value of the resolution-seconds parameter). The names of metrics are like `javamelody.appContext.hostName.metricName`, so you will be able to filter metrics, for example for one application deployed to several hosts.
 
 To enable sending the metrics, add a parameter `statsd-address` with hostname:port of the StatsD daemon, in web.xml, in context or in system properties like the other [parameters](UserGuide#6-optional-parameters). For example in system properties: `-Djavamelody.statsd-address=11.22.33.44:8125`.
 
@@ -848,7 +848,7 @@ Screenshot of Prometheus:
 
 ### "Last Value" metrics ###
 
-The other collector integrations export the "lastValue" (the values that make up the "graphs" in the standard JavaMelody report). These values are aggregated internally on a `resolution-seconds` (default 60) window. Prometheus generally prefers to ingest raw counters and real-time gauges when possible. Because these "lastValue" metrics may be difficult to interpret correctly in Prometheus, and also many are redundant, they are disabled by default. _Since 1.73_, to enable the "Last Value" metrics, request `/monitoring?format=prometheus&includeLastValue=true`. That is, change your scrape_config to:
+The other collector integrations export the "lastValue" (the values that make up the "graphs" in the standard JavaMelody report). These values are aggregated internally on a `resolution-seconds` (default 60) window. Prometheus generally prefers to ingest raw counters and real-time gauges when possible. Because these "lastValue" metrics may be difficult to interpret correctly in Prometheus, and also many are redundant, they are disabled by default. To enable the "Last Value" metrics, request `/monitoring?format=prometheus&includeLastValue=true`. That is, change your scrape_config to:
 
 ```yml
     params:
@@ -860,7 +860,7 @@ The other collector integrations export the "lastValue" (the values that make up
 
 ## JSP tags for Prometheus ##
 
-_Since 1.80_, If you want other metrics for Prometheus than the standard ones as said above, you can write and add a JSP (Java Server Page) in your webapp for that.
+If you want other metrics for Prometheus than the standard ones as said above, you can write and add a JSP (Java Server Page) in your webapp for that.
 And in your JSP, you can use JSP tags provided by JavaMelody to make writing it easier.
 The JSP tags provided allow to export metrics from:
 * MBeans like in JMX

@@ -366,7 +366,7 @@ public class Factory {
 }
 ```
 
-Or if you want to monitor only a piece of code without creating a method around that piece of code, you can do like the following and the results will be displayed in the statistics, _since 1.77_:
+Or if you want to monitor only a piece of code without creating a method around that piece of code, you can do like the following and the results will be displayed in the statistics :
 ```java
 import net.bull.javamelody;
 
@@ -388,7 +388,7 @@ Three parameters can be defined in web.xml, in context or in system properties l
   * or "sampling-included-packages" for a list of included packages
 
 ## MongoDB monitoring ##
-If you use MongoDB V3, you can monitor calls to MongoDB collections (_since v1.61_).
+If you use MongoDB V3, you can monitor calls to MongoDB collections.
 
 To enable the MongoDB monitoring, after getting your database in your code
 
@@ -405,7 +405,7 @@ Inspired by [Apache Sirona](http://sirona.incubator.apache.org/)
 
 If you use JPA with a persistence.xml file, you can monitor main calls on the JPA [EntityManager](http://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html).
 
-_Since 1.81_ and with JPA 2, the JPA monitoring should be always enabled, with JPA statistics in the reports. If it's not in your case, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file (except when using EclipseLink). For example:
+With JPA 2, the JPA monitoring should be always enabled, with JPA statistics in the reports. If it's not in your case, set `net.bull.javamelody.JpaPersistence` as JPA Provider in your persistence.xml file (except when using EclipseLink). For example:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <persistence version="2.0"
@@ -808,7 +808,7 @@ _Since 1.87_, if you want another prefix than `javamelody.appContext.hostName.` 
 
 ## Exposing metrics to Prometheus ##
 
-As an extra, _since 1.70_, you can export metrics in a format that can be scraped by [Prometheus](https://prometheus.io/). Prometheus differs from the other collector integrations in that Prometheus is designed to scrape an available URL rather than receive metrics. The metrics that are exposed by this report are real-time values of the JavaMelody counters, allowing the metrics resolution to be controlled by the Prometheus `scrape_interval` settings. The metrics then can be visualized via the Prometheus web interface or in [Grafana](http://grafana.org/) dashboards.
+As an extra, you can export metrics in a format that can be scraped by [Prometheus](https://prometheus.io/). Prometheus differs from the other collector integrations in that Prometheus is designed to scrape an available URL rather than receive metrics. The metrics that are exposed by this report are real-time values of the JavaMelody counters, allowing the metrics resolution to be controlled by the Prometheus `scrape_interval` settings. The metrics then can be visualized via the Prometheus web interface or in [Grafana](http://grafana.org/) dashboards.
 
 To access the Prometheus formatted metrics, simply request `/monitoring?format=prometheus`.
 

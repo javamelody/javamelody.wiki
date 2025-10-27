@@ -856,8 +856,6 @@ The other collector integrations export the "lastValue" (the values that make up
       includeLastValue: ['true']
 ```
 
-~~To enable, set the property `prometheus-include-last-value` to true in web.xml, in context or system properties the like other [parameters](UserGuide#6-optional-parameters). For example, in system properties set `-Djavamelody.prometheus-include-last-value=true`.~~
-
 ## JSP tags for Prometheus ##
 
 If you want other metrics for Prometheus than the standard ones as said above, you can write and add a JSP (Java Server Page) in your webapp for that.

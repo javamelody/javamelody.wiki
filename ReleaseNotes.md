@@ -2,8 +2,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * Fix [#1259](../issues/1259) Compatibility with Tomcat 11 in strict servlet compliance mode.
  * Fix [#1276](../issues/1276) Rare ConcurrentModificationException when displaying the monitoring page
+ * Fix [#1259](../issues/1259) Compatibility with Tomcat 11 in strict servlet compliance mode.
 
 ### Next release (1.x) ###
 

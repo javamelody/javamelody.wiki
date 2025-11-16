@@ -15,7 +15,7 @@ The Liferay plugin is also published in the [Liferay marketplace](https://web.li
 ### SQL monitoring ###
 
 Then, if you want to monitor the SQL requests executed by Liferay and the jdbc connections used:
-  * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties file``` in the directory ```$TOMCAT_HOME/webapps/ROOT/WEB-INF/classes``` with the following line :
+  * Configure Liferay to use a JNDI datasource. For example, add a ```portal-ext.properties``` file in the directory ```$TOMCAT_HOME/webapps/ROOT/WEB-INF/classes``` with the following line :
 ```properties
 jdbc.default.jndi.name=jdbc/LiferayPool
 ```

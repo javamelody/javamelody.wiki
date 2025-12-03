@@ -5,6 +5,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * Fix [#1267](../issues/1267) Java 24 warnings, by replacing NIO ByteBuffers with Foreign Function and Memory api ([JEP 454](https://openjdk.org/jeps/454)) when using Java 22 or later.
  * Fix [#1276](../issues/1276) Rare ConcurrentModificationException when displaying the monitoring page.
  * Fix [#1259](../issues/1259) Compatibility with Tomcat 11 in strict servlet compliance mode.
+ * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Fix placeholder page, remove inline JS ([JENKINS-76306](https://issues.jenkins.io/browse/JENKINS-76306) thanks to _Daniel Beck_).
 
 ### Next release (1.x) ###
 

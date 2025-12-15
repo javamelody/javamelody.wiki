@@ -2,6 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ * Add javamelody-spring-boot4-starter for Spring Boot 4 ([PR 1279](../pull/1279), with help from _Misagh Moayyed_)
  * Fix [#1267](../issues/1267) Java 24 warnings, by replacing NIO ByteBuffers with Foreign Function and Memory api ([JEP 454](https://openjdk.org/jeps/454)) when using Java 22 or later.
  * Fix [#1276](../issues/1276) Rare ConcurrentModificationException when displaying the monitoring page.
  * Fix [#1259](../issues/1259) Compatibility with Tomcat 11 in strict servlet compliance mode.

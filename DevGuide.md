@@ -57,7 +57,7 @@ This is an internal reminder of the steps of the release process.
   * Edit Maven password
   * run release script: https://github.com/javamelody/javamelody/blob/master/javamelody-release.cmd after `set releaseVersion=x.y.z` and `set developmentVersion=x.y.z-SNAPSHOT`
   * **Maven central**
-    * https://oss.sonatype.org/ : log in, close and release to publish artefacts in Maven central
+    * https://central.sonatype.com/publishing/deployments : log in, publish artefacts in Maven central
   * **update [Release notes](ReleaseNotes)** with version
   * **jenkins plugin** (https://plugins.jenkins.io/monitoring)
     * add release from created tag with release notes for version: https://github.com/jenkinsci/monitoring-plugin/releases
@@ -66,7 +66,7 @@ This is an internal reminder of the steps of the release process.
     * add version from [releases](https://github.com/javamelody/jira-confluence-javamelody/releases)
   * **liferay plugin**
     * ~~Login and [Add new version](https://web.liferay.com/web/evernat/developer-apps) from [releases](https://github.com/javamelody/liferay-javamelody/releases) to the [Liferay Marketplace](https://web.liferay.com/marketplace/-/mp/application/86496285)~~
-  * **wait artefacts** to be available in Maven central http://search.maven.org/#search|ga|1|javamelody
+  * **wait artefacts** to be available in Maven central https://central.sonatype.com/search?q=javamelody
   * increment maven version in [UserGuide#Dependencies](UserGuide#dependencies) and in [SpringBootStarter](SpringBootStarter)
   * **grails plugin** (https://github.com/javamelody/grails-melody-plugin, [grails documentation](http://grails-plugins.github.io/grails-release/docs/manual/guide/plugins.html)), maintainer : [Sergio Michels](https://github.com/sergiomichels)
     * increment javamelody-core and plugin versions in build.gradle

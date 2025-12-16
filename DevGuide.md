@@ -14,11 +14,11 @@ https://github.com/javamelody/javamelody/
 
 After decompressing the zip file or after the checkout, in the javamelody-core directory, you can use the "mvn clean install -DskipTests" command using [maven](http://maven.apache.org)
 to rebuild the javamelody-core.jar and javamelody-collector-server.war files which are those available in "Releases".
-You must define the environment variable JAVA\_HOME with the path of a JDK 1.8 to compile the sources.
+You must define the environment variable JAVA\_HOME with the path of a JDK 22 or later to compile the sources.
 
 ### Development ###
 
-The development is done with [Eclipse](http://www.eclipse.org) in its latest version and with the jdk 1.8 for compilation.
+The development is done with [Eclipse](http://www.eclipse.org) in its latest version and with the jdk 22 or later for compilation.
 
 The manager of sources is GitHub at https://github.com/javamelody/javamelody/
 

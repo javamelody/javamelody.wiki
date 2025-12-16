@@ -2,13 +2,17 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+### Next release (1.x) ###
+
+### 2.6.0 ###
+
  * Add javamelody-spring-boot4-starter for Spring Boot 4 ([PR 1279](../pull/1279), with help from _Misagh Moayyed_). For Spring Boot 3, use javamelody-spring-boot-starter as before.
  * Fix [#1267](../issues/1267) Java 24 warnings, by replacing NIO ByteBuffers with Foreign Function and Memory api ([JEP 454](https://openjdk.org/jeps/454)) when using Java 22 or later.
  * Fix [#1276](../issues/1276) Rare ConcurrentModificationException when displaying the monitoring page.
  * Fix [#1259](../issues/1259) Compatibility with Tomcat 11 in strict servlet compliance mode.
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Fix placeholder page, remove inline JS ([JENKINS-76306](https://issues.jenkins.io/browse/JENKINS-76306) thanks to _Daniel Beck_).
 
-### Next release (1.x) ###
+### 1.99.4 ###
 
  * Fix [#1276](../issues/1276) Rare ConcurrentModificationException when displaying the monitoring page
  * In [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), add access to the monitoring page at `/plugins/servlet/monitoring` for Bitbucket ([dac53bd](https://github.com/javamelody/jira-confluence-javamelody/commit/dac53bd))

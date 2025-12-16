@@ -9,6 +9,7 @@ And
   1. More unit tests
   1. More integration tests (all JDK/JRE and versions, all OS, all application servers and versions, all navigators)
   1. **Translations** (Spanish...)
+  1. When a datasource is used in the monitored app, display a graph of the value every minute of the mean time in ms to get a jdbc connection from the datasource (often 0 ms if a jdbc connection is available or sometimes more than 0 if all connections are already used and wait is needed, which slows things down in the app)
   1. If the transaction isolation level is not read committed (unusual), display a warning about slowness or bugs
   1. Display the 100 latest slow requests for each counter (duration at severe level when they were executed), including user and http parameters
   1. Possibility to add graphics based on configurable MBeans values (such as business metrics)

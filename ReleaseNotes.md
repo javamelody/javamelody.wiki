@@ -11,7 +11,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (1.x) ###
 
  * Fix [#1276](../issues/1276) Rare ConcurrentModificationException when displaying the monitoring page
- * In [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), add access to the monitoring page at /plugins/servlet/monitoring for Bitbucket ([dac53bd](https://github.com/javamelody/jira-confluence-javamelody/commit/dac53bd))
+ * In [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin), add access to the monitoring page at `/plugins/servlet/monitoring` for Bitbucket ([dac53bd](https://github.com/javamelody/jira-confluence-javamelody/commit/dac53bd))
  * In [Liferay plugin](https://github.com/javamelody/javamelody/wiki/LiferayPlugin), fix [#28](https://github.com/javamelody/liferay-javamelody/issues/28) JDBC monitoring not working with Liferay 7.4+
 
 ### javamelody-spring-boot-starter 2.5.1 ###

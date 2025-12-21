@@ -109,7 +109,7 @@ If you want to add authentication on this page, you can add a system property `-
 
 Known [issues](https://github.com/javamelody/sonar-javamelody/issues): The authentication is currently not linked to Sonar authentication. The SQL requests are not monitored. And pull requests are welcome.
 
-**End of life. Sonarqube has migrated to jakarta servlet api which is not a problem for javamelody, but Sonarqube has also [dropped support of ServletFilter](https://github.com/SonarSource/sonarqube/commit/70f938bab6e565d8842a966d29104a046d469471) and so usage of the standard servlet api and of javamelody becomes impossible. So sonar-javamelody will not be compatible with Sonarqube v25 and later. No other release of sonar-javameloy is expected.**
+**End of life. Sonarqube has migrated to jakarta servlet api which is not a problem for javamelody, but Sonarqube has also [dropped support of ServletFilter](https://github.com/SonarSource/sonarqube/commit/70f938bab6e565d8842a966d29104a046d469471) and so usage of the standard servlet api and of javamelody becomes impossible. So sonar-javamelody will not be compatible with Sonarqube v25 and later. No other release of the plugin sonar-javameloy is expected.**
 
 ### Grails Plugin ###
 

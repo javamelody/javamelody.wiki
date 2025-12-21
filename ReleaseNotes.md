@@ -6,6 +6,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (1.x) ###
 
+ * 
+
 ### 2.6.0 ###
 
  * Add javamelody-spring-boot4-starter for Spring Boot 4 ([PR 1279](../pull/1279), with help from _Misagh Moayyed_). For Spring Boot 3, use javamelody-spring-boot-starter as before.

@@ -2,6 +2,8 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Migrate tests to JUnit Jupiter ([PR 19](https://github.com/jenkinsci/monitoring-plugin/pull/19), thanks to _Daniel Krämer_)
+
 ### Next release (1.x) ###
 
 ### 2.6.0 ###

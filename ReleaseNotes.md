@@ -15,7 +15,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * Fix [#1276](../issues/1276) Rare ConcurrentModificationException when displaying the monitoring page.
  * Fix [#1259](../issues/1259) Compatibility with Tomcat 11 in strict servlet compliance mode.
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Fix placeholder page, remove inline JS ([JENKINS-76306](https://issues.jenkins.io/browse/JENKINS-76306) thanks to _Daniel Beck_).
- * The new v2.x of [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin) is compatible with JIRA 11+, Confluence 10+, Bamboo 12+, Bitbucket 10+.
+ * The new v2.x of [Jira/Confluence/Bamboo/Bitbucket monitoring plugin](https://github.com/javamelody/javamelody/wiki/AtlassianPlugin) is compatible with JIRA 11+, Confluence 10+, Bamboo 12+, Bitbucket 10+, but not compatible before JIRA 11, Confluence 10, Bamboo 12, Bitbucket 10.
 
 ### 1.99.4 ###
 

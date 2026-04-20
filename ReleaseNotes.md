@@ -4,6 +4,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Migrate tests to JUnit Jupiter ([PR 19](https://github.com/jenkinsci/monitoring-plugin/pull/19), thanks to _Daniel Krämer_)
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Test with Java 25 ([PR 21](https://github.com/jenkinsci/monitoring-plugin/pull/21), thanks to _Mark Waite_)
+ * Drop support of Struts action ([710c89b](../commit/710c89b))
 
 ### Next release (1.x) ###
 

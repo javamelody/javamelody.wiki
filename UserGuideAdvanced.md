@@ -129,13 +129,14 @@ Please note that the centralized collect server with javamelody-collector-server
 ### 1. War file of the webapp of monitoring ###
 
 Copy the javamelody-collector-server.war file from [releases](../releases) to the centralized server.
-Note : If you use javamelody 2.x for Jakarta EE in your monitored application, get the latest javamelody-collector-server.war file from 1.x releases which is compatible with javamelody 2.x. 
 
 ### 2. Deployment of the webapp of monitoring ###
 
 Note : An alternative which does not need an application server is described in the following chapter.
 
-Deploy the javamelody-collector-server.war file in the Java EE application server of your choice, such as [Tomcat 9](https://tomcat.apache.org/download-90.cgi).
+The minimum required java version for the collect server is Java 21.
+
+Deploy the javamelody-collector-server.war file in the Java EE application server of your choice, such as [Tomcat](https://tomcat.apache.org/).
 If it is Tomcat, you can write an xml context file named 'javamelody.xml' in the directory
 conf/Catalina/localhost of Tomcat as in the following example:
 
@@ -158,7 +159,7 @@ If xml format is desired instead of java serialization as transport format betwe
 ### 3. Simpler alternative of deployment of the webapp of monitoring ###
 
 As an alternative to the deployment described in the last chapter for the webapp of monitoring in a java application
-server, it is possible to launch the [winstone](http://winstone.sourceforge.net) (LGPL) servlet container
+server, it is possible to launch the [winstone](https://github.com/jenkinsci/winstone) (LGPL or CDDL) servlet container
 already included in the javamelody-collector-server.war file.
 You only need to use the launch command "java -jar javamelody-collector-server.war" and to specify in system properties each
 of the monitoring parameters detailed above.
@@ -170,10 +171,12 @@ java -jar javamelody-collector-server.war
 java -Djavamelody.resolution-seconds=120 -Djavamelody.log=true -jar javamelody-collector-server.war
 ```
 
+The minimum required java version for the collect server is Java 21.
+
 The settings of http ports, server mode, memory and logs can be done like this:
 
 ```
-java -server -Xmx128m -jar javamelody-collector-server.war --httpPort=8080 --ajp13Port=8009 2>&1 >>javamelody.log
+java -server -Xmx512m -jar javamelody-collector-server.war --httpPort=8080 --ajp13Port=8009 2>&1 >>javamelody.log
 ```
 
 Other parameters exist for the servlet container. You can read them with:

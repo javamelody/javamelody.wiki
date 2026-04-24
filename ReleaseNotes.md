@@ -3,7 +3,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (2.x) ###
 
  * Fix ClassNotFoundException: org.eclipse.jetty.ee9.servlet.listener.IntrospectorCleaner, when starting the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) ([004fc2e](../commit/004fc2e))
- * In the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), upgrade to [upgrade to winstone 8.1039.v78300b_1d48a_9 and jetty 12.1.8](https://github.com/javamelody/javamelody/commit/471f64f9a5e388fcb8f7189141f8bdba1ed742f2) ([471f64f](../commit/471f64f))
+ * In the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup), upgrade to [upgrade to winstone 8.1039.v78300b_1d48a_9 and jetty 12.1.8](https://github.com/javamelody/javamelody/commit/471f64f9a5e388fcb8f7189141f8bdba1ed742f2) ([471f64f](../commit/471f64f)). Minimum required Java version is now Java 21.
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Migrate tests to JUnit Jupiter ([PR 19](https://github.com/jenkinsci/monitoring-plugin/pull/19), thanks to _Daniel Krämer_)
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Test with Java 25 ([PR 21](https://github.com/jenkinsci/monitoring-plugin/pull/21), thanks to _Mark Waite_)
  * Drop support of Struts action ([710c89b](../commit/710c89b))

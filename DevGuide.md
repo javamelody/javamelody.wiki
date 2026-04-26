@@ -56,7 +56,7 @@ This is an internal reminder of the steps of the release process.
 
   * Edit Maven password
   * Use JDK version 22 or later. Use `set JAVA_HOME=...` if needed.
-  * run release script: https://github.com/javamelody/javamelody/blob/master/javamelody-release.cmd after `set releaseVersion=x.y.z` and `set developmentVersion=x.y.z-SNAPSHOT` (Tests are currently slow in Windows 11 and TestProcessInformations sometimes fails without consequence)
+  * run release script: https://github.com/javamelody/javamelody/blob/master/javamelody-release.cmd after `set releaseVersion=x.y.z` and `set developmentVersion=x.y.z-SNAPSHOT` (Tests are currently slow in Windows 11 and TestProcessInformations sometimes fails in Windows 11 without consequence)
   * **Maven central**
     * https://central.sonatype.com/publishing/deployments : log in, publish artefacts in Maven central
   * **update [Release notes](ReleaseNotes)** with version

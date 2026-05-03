@@ -299,8 +299,8 @@ Similarly, the parameter `sql-transform-pattern` is a
 to transform descriptions of sql requests (not binded identifiers for a "in" clause for example)
 in order to be able to aggregate on these requests.
 
-And the parameters `jpa-transform-pattern`, `ejb-transform-pattern`, `spring-transform-pattern`, `guice-transform-pattern`, `error-transform-pattern`, `log-transform-pattern`, `job-transform-pattern`, `jsf-transform-pattern` and `jsp-transform-pattern` can transform descriptions of
-jpa methods, of ejb3 methods, of spring methods, of guice methods, of http system errors, of system error logs, of names of jobs, of jsf actions or of jsp pages (in order to aggregate by ejb components and not by ejb methods for example)
+And the parameters `jpa-transform-pattern`, `ejb-transform-pattern`, `spring-transform-pattern`, `guice-transform-pattern`, `error-transform-pattern`, `log-transform-pattern`, `job-transform-pattern`, `jsf-transform-pattern`, `struts-transform-pattern` and `jsp-transform-pattern` can transform descriptions of
+jpa methods, of ejb3 methods, of spring methods, of guice methods, of http system errors, of system error logs, of names of jobs, of jsf actions, of struts actions or of jsp pages (in order to aggregate by ejb components and not by ejb methods for example)
 
 The parameter `log` can activate logs of http requests at the INFO level (`false` by default).
 The http request will be logged with the duration and the size of the response
@@ -321,7 +321,7 @@ The parameters `warning-threshold-millis` and `severe-threshold-millis` are the 
 (global mean + 1 standard deviation and global mean + 2 x standard deviation by default, this default setting gives dynamic thresholds which indicate the requests with unusual mean times regardless of the application). Beyond the thresholds the mean times are displayed in orange or in red and are separately counted in summary tables with their average time percentages, hits, etc.
 These threshold parameters can serve as a basis for a SLA (service level) of an application, for which constraints can be defined such as "response time less than 2s for 90% of http requests".
 
-The parameter `displayed-counters` can modify the displayed counters for the statistics and for the graphics (`http,sql,error,log` by default). So the counters displayed by default are those with keys http, sql, error and log. The counters with keys jsf, jsp, ejb, spring, guice and services are automatically displayed when they are used (see below for ejb, spring or guice and see the [Advanced user's guide](UserGuideAdvanced#business-facades-without-ejb3-and-without-spring-and-without-guice) for services without ejb, spring and guice).
+The parameter `displayed-counters` can modify the displayed counters for the statistics and for the graphics (`http,sql,error,log` by default). So the counters displayed by default are those with keys http, sql, error and log. The counters with keys jsf, struts, jsp, ejb, spring, guice and services are automatically displayed when they are used (see below for ejb, spring or guice and see the [Advanced user's guide](UserGuideAdvanced#business-facades-without-ejb3-and-without-spring-and-without-guice) for services without ejb, spring, guice or struts).
 So the parameter `displayed-counters` can hide some counters with for example the value `http,sql,ejb,spring`.
 
 The parameter `monitoring-path` (`/monitoring` by default) is used to change the path in the URL to open
@@ -608,7 +608,7 @@ or you can use other pointcuts like the following with a common interface (or su
 </beans>
 ```
 
-[RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) initialized as Spring bean, for example `<bean id="restTemplate" class="org.springframework.web.client.RestTemplate" />` and Spring beans having an annotation [@Controller](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Controller.html), [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html), [@Service](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Service.html) are automatically monitored by simply adding `net/bull/javamelody/monitoring-spring.xml` in the Spring context. _Since 1.70_, methods annotated by [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html), [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html) are monitored by adding `net/bull/javamelody/monitoring-spring-scheduled.xml` in the Spring context.
+[RestTemplate](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/client/RestTemplate.html) initialized as Spring bean, for example `<bean id="restTemplate" class="org.springframework.web.client.RestTemplate" />` and Spring beans having an annotation [@Controller](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Controller.html), [@RestController](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/bind/annotation/RestController.html), [@Service](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/stereotype/Service.html) are automatically monitored by simply adding `net/bull/javamelody/monitoring-spring.xml` in the Spring context. Methods annotated by [@Async](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Async.html), [@Scheduled](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html) or [@Schedules](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Schedules.html) are monitored by adding `net/bull/javamelody/monitoring-spring-scheduled.xml` in the Spring context.
 
 ### 10. Business facades (if Guice) ###
 
@@ -693,7 +693,28 @@ You don't need to do anything to have JSF statistics.
 
 ### 12. Struts 2 Actions ###
 
-Support of Struts 2 actions removed since v2.7.0.
+_Since 2.8.0,_ if the application to monitor contains some [Struts v7](http://struts.apache.org/) actions,
+a counter can be created for statistics of execution of actions.
+For this, a Struts interceptor must be added.
+
+In your Struts xml file, add the following lines (or add the "monitoring" interceptor
+in your default stack) :
+
+```xml
+<package name="default" extends="struts-default" >
+	<interceptors>
+		<interceptor name="monitoring" class="net.bull.javamelody.StrutsInterceptor"/>
+		<interceptor-stack name="myStack">
+			<interceptor-ref name="monitoring"/>
+			<interceptor-ref name="defaultStack"/>
+		</interceptor-stack>
+	</interceptors>
+
+	<default-interceptor-ref name="myStack"/>
+</package>
+```
+
+Then, in all your Struts packages, use the "default" package with `extends="default"`.
 
 ### 13. Batch jobs (if Quartz) ###
 
@@ -892,7 +913,7 @@ Or, if you want BASIC authentication with username and password, but do no want 
 ...
 ```
 
-_Since 1.83,_ you may not want to write the parameter like `user1:pwd1` as clear text in configuration or script files, so you can write it like `user1:{SHA-256}c375ad9edb07c1f1ce9c6868f6c4b4af1da7cb777abfcda713d86f09e992ece8` with a one-way hash of the password instead. To compute the hash of the password (with a fixed salt against [rainbow tables](https://en.wikipedia.org/wiki/Rainbow_table)):
+You may not want to write the parameter like `user1:pwd1` as clear text in configuration or script files, so you can write it like `user1:{SHA-256}c375ad9edb07c1f1ce9c6868f6c4b4af1da7cb777abfcda713d86f09e992ece8` with a one-way hash of the password instead. To compute the hash of the password (with a fixed salt against [rainbow tables](https://en.wikipedia.org/wiki/Rainbow_table)):
 - use the html page at .../monitoring?part=hashPassword in a webapp monitored by javamelody 1.83.0 or later (it is recommended to choose a complex password and the SHA-256 algorithm at least)
 - or use the html page at http://javamelody.org/demo/monitoring?part=hashPassword
 - or on the command line: `java -cp javamelody-core-1.83.0.jar net.bull.javamelody.internal.common.MessageDigestPasswordEncoder passwordToHash` (Download [javamelody-core-1.83.0.jar](https://github.com/javamelody/javamelody/releases/download/javamelody-core-1.83.0/javamelody-core-1.83.0.jar))

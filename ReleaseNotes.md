@@ -2,7 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * 
+ * Add support of Struts v7 action ([7726320](../commit/7726320))
 
 ### Next release (1.x) ###
 
@@ -15,7 +15,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
  * In javamelody-core, in the [optional collector server](UserGuideAdvanced#optional-centralization-server-setup) and in the [Jenkins plugin](https://plugins.jenkins.io/monitoring), aws sdk v1 is EOL so javamelody drops support of aws sdk v1 and adds support of aws sdk v2 when publishing metrics to CloudWatch or when uploading heap dumps to S3. ([4798b31](../commit/4798b31)). Migration : If you have dependencies in your app with javamelody-core and aws-java-sdk-cloudwatch or aws-java-sdk-s3, you should upgrade your dependency [cloudwatch](https://central.sonatype.com/artifact/software.amazon.awssdk/cloudwatch) or [s3](https://central.sonatype.com/artifact/software.amazon.awssdk/s3) to v2 in order for javamelody can use it. In Jenkins, if you have the plugin [aws sdk cloudwatch v1](https://plugins.jenkins.io/aws-java-sdk-cloudwatch/) for the monitoring plugin to publish metrics to CloudWatch, you should install the plugin [aws sdk cloudwatch v2](https://plugins.jenkins.io/aws-java-sdk2-cloudwatch/). No action is needed in the optional collector server, since it already includes dependencies for aws sdk v2.
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Migrate tests to JUnit Jupiter ([PR 19](https://github.com/jenkinsci/monitoring-plugin/pull/19), thanks to _Daniel Krämer_)
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), Test with Java 25 ([PR 21](https://github.com/jenkinsci/monitoring-plugin/pull/21), thanks to _Mark Waite_)
- * Drop support of Struts action ([710c89b](../commit/710c89b))
+ * Drop support of Struts v2 action ([710c89b](../commit/710c89b))
 
 ### 2.6.0 ###
 

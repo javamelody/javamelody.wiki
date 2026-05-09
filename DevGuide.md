@@ -54,7 +54,7 @@ The manual tests are written in the OpenOffice [Test plan](resources/Test%20plan
 
 This is an internal reminder of the steps of the release process.
 
-  * Edit Maven password
+  * Edit Maven password for [maven.jenkins-ci.org](https://www.jenkins.io/doc/developer/publishing/releasing-manually/), [github-release](https://github.com/settings/tokens), [central](https://central.sonatype.org/publish/publish-portal-maven/)
   * Use JDK version 22 or later. Use `set JAVA_HOME=...` if needed.
   * run release script: https://github.com/javamelody/javamelody/blob/master/javamelody-release.cmd after `set releaseVersion=x.y.z` and `set developmentVersion=x.y.z-SNAPSHOT`
   * **Maven central**

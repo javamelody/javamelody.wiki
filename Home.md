@@ -48,8 +48,8 @@ There are a [Jenkins plugin](https://plugins.jenkins.io/monitoring) and a [JIRA/
 
 [Roots conference slides](http://www.slideshare.net/djkarlsen/significance-of-metrics) and [video](http://vimeo.com/channels/rootsconf#24706626) by David Karlsen
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/net.bull.javamelody/javamelody-core/badge.svg)](https://maven-badges.herokuapp.com/maven-central/net.bull.javamelody/javamelody-core)
+[![Maven Central Version](https://img.shields.io/maven-central/v/net.bull.javamelody/javamelody-core)](https://central.sonatype.com/namespace/net.bull.javamelody)
 [![Percentage of issues still open](http://isitmaintained.com/badge/open/javamelody/javamelody.svg)](http://isitmaintained.com/project/javamelody/javamelody "Percentage of issues still open")
-[![Build Status](https://travis-ci.com/javamelody/javamelody.svg?branch=master)](https://travis-ci.com/javamelody/javamelody) 
+[![build](https://github.com/javamelody/javamelody/actions/workflows/maven.yml/badge.svg)](https://github.com/javamelody/javamelody/actions/workflows/maven.yml)
 ![GitHub stars](https://img.shields.io/github/stars/javamelody/javamelody?style=social)
 ![Twitter Follow](https://img.shields.io/twitter/follow/java_melody?label=Follow&style=social)

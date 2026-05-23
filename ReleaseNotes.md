@@ -2,6 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ * fix OWASP dependency-check-maven wrongly flags javamelody-core for CVE-2020-27511 in vendored prototype.js ([PR 1302](../pull/1302), with help from _Dan McLaughlin_).
  * Add support of Struts v7 action ([7726320](../commit/7726320))
 
 ### Next release (1.x) ###

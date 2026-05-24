@@ -1,7 +1,5 @@
 # Atlassian Jira, Confluence and Bamboo Plugin #
 
-**Attention**: The plugin managers may say that the latest javamelody versions are incompatible, but in fact they are certainly compatible as displayed on the [plugin history page](https://marketplace.atlassian.com/apps/20909/javamelody-monitoring-plugin/version-history).
-
 For information on the data center use case with several nodes, see the [Atlassian Data Center](#atlassian-data-center) chapter.
 
 If you want to monitor a [Jira](http://www.atlassian.com/software/jira/), [Confluence](http://www.atlassian.com/software/confluence/), a [Bamboo](http://www.atlassian.com/software/bamboo/) or [Bitbucket](https://www.atlassian.com/software/bitbucket) server, you can install JavaMelody easily with a [Jira/Confluence/Bamboo plugin](https://github.com/javamelody/jira-confluence-javamelody). For this, [download](https://github.com/javamelody/jira-confluence-javamelody/releases) the **jira-confluence-javamelody.jar** file of the plugin and copy the file:

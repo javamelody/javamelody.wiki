@@ -2,7 +2,7 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
- * 
+ * Fix [#1306](../issues/1306) After request forward, MonitoringFilter drops the buffered getWriter() tail used in JSP views — response truncated at the last 8 KiB boundary under Tomcat 11
 
 ### Next release (1.x) ###
 

@@ -3,6 +3,9 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 ### Next release (2.x) ###
 
  * Fix [#1306](../issues/1306) After request forward, MonitoringFilter drops the buffered getWriter() tail used in JSP views — response truncated at the last 8 KiB boundary under Tomcat 11
+ * Fix Dependencies report leaves name/group/version blank for jars without an embedded pom.xml ([9179f7d](../commit/9179f7d) by 
+View StefanPenndorf's full-sized avatar
+_Stefan Penndorf_) 
  * Fix [#1316](../issues/1316) Wrong cpu time displayed in the current requests, when using an optional collector server
 
 ### Next release (1.x) ###

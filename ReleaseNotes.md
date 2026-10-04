@@ -2,15 +2,19 @@ Releases are available [in github releases](../releases) or [in Maven Central](h
 
 ### Next release (2.x) ###
 
+ *
+
+### Next release (1.x) ###
+
+ * 
+
+### 2.9.0 ###
+
  * Fix [#1306](../issues/1306) After request forward, MonitoringFilter drops the buffered getWriter() tail used in JSP views — response truncated at the last 8 KiB boundary under Tomcat 11
  * Fix [#1310](../issues/1310) Dependencies report leaves name/group/version blank for jars without an embedded pom.xml ([9179f7d](../commit/9179f7d) by _Stefan Penndorf_) 
  * Fix [#1319](../issues/1319) META-INF/spring-configuration-metadata.json is missing from javamelody-spring-boot4-starter for version 2.6.0 and newer
  * Fix [#1316](../issues/1316) Wrong cpu time displayed in the current requests, when using an optional collector server
  * In the [Jenkins plugin](https://plugins.jenkins.io/monitoring), support the experimental manage jenkins view ([JENKINS-76423](https://issues.jenkins.io/browse/JENKINS-76423)).
-
-### Next release (1.x) ###
-
- * 
 
 ### 2.8.0 ###
 

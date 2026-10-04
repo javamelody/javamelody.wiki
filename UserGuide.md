@@ -988,7 +988,7 @@ If you have Maven, you can use the dependencies `javamelody-core` (`jrobin` is i
 <dependency>
 	<groupId>net.bull.javamelody</groupId>
 	<artifactId>javamelody-core</artifactId>
-	<version>2.8.0</version>
+	<version>2.9.0</version>
 </dependency>
 <!-- or javamelody-core for Java EE such as Tomcat 9 -->
 <dependency>
